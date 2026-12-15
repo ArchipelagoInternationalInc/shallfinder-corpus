@@ -1,0 +1,2307 @@
+{
+  "file": "36C26126Q1034__36C26126Q1034-Brand-Name-VAPIHCS-Flooring-Materials-.pdf",
+  "status": "ok",
+  "model": "claude-sonnet-5",
+  "pageCount": 73,
+  "chunks": 10,
+  "truncations": 0,
+  "emptyChunks": 0,
+  "rawRowCount": 186,
+  "finalRows": 202,
+  "duplicatesRemoved": 67,
+  "fragmentsRemoved": 33,
+  "fragmentsDropped": [
+    {
+      "verbatim": "The Contractor shall update the information in the Federal Awardee Performance and Integrity Information System (FAPIIS) on a semi-annual basis, throughout the life of the contract, by posting the required information in the System for Award Management via https://www.sam.gov.",
+      "normalized": "Contractor must update FAPIIS information semi-annually throughout contract life via SAM.gov.",
+      "section_ref": "52.209-9(a)",
+      "page": 38,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "For indefinite delivery contracts, the Contractor shall report to both the contracting office\nfor the indefinite delivery contract and the contracting office for any affected order.",
+      "normalized": "For indefinite delivery contracts, Contractor shall report to both the IDIQ contracting office and the contracting office for the affected order.",
+      "section_ref": null,
+      "page": 55,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "[The offeror shall enter the name and unique\nentity identifier of each party to the joint venture: _________________.]",
+      "normalized": "Offeror shall enter the name and unique entity identifier of each party to the EDWOSB joint venture.",
+      "section_ref": "52.219-1(c)(4)",
+      "page": 65,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Provide an overview of the delivery timeline. Indicate if there are any supply chain\nand/or long lead timelines.",
+      "normalized": "Offeror must provide an overview of the delivery timeline and indicate any supply chain or long lead timelines.",
+      "section_ref": "52.212-2(a)",
+      "page": 72,
+      "verb": "imperative",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Complete all contract line-item numbers (CLIN) listed in section B2 Price/Cost Schedule.",
+      "normalized": "Offeror must complete all CLINs listed in section B2 Price/Cost Schedule.",
+      "section_ref": "52.212-2(a)",
+      "page": 73,
+      "verb": "imperative",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Price quote must be submitted separately from the other factor\nsubmissions.",
+      "normalized": "Offeror must submit its price quote separately from the other factor submissions.",
+      "section_ref": "52.212-2(a)",
+      "page": 73,
+      "verb": "must",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Cove Base- Flexco 6” Wallflowers TS Rubber Base Cove 4’ Gray 036 Base",
+      "normalized": "Cove Base (Flexco 6-inch Wallflowers TS Rubber Base) product-specification table, page 5, at least 2 required characteristics (ASTM F1861, ASTM E648/NFPA 253); list may continue past excerpt.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Must meet ASTM E84 – Flammability Class A",
+      "normalized": "Flooring materials (sheet vinyl, carpet tile, rubber flooring, epoxy floor coatings) must meet a series of listed ASTM/NSF/CRI/LEED performance specifications; product-specification table, page 6, approximately 33 specification items.",
+      "section_ref": "SOW",
+      "page": 6,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "In the event of any unlawful or accidental removal, defacing, alteration, or destruction of records, Contractor must report to VAPIHCS",
+      "normalized": "If any unlawful or accidental removal, defacing, alteration, or destruction of records occurs, Contractor must report it to VAPIHCS.",
+      "section_ref": "SOW 9.C.4",
+      "page": 10,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Electronic records and associated metadata must be accompanied by sufficient technical documentation to permit understanding and use of the records and data.",
+      "normalized": "Electronic records and associated metadata must be accompanied by sufficient technical documentation permitting understanding and use of the records and data.",
+      "section_ref": "SOW C.3",
+      "page": 10,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Amounts shall be due at the earliest of the following dates:\n(A) The date fixed under this contract.\n(B) The date of the first written demand for payment, including any demand for payment\nresulting from a termination for cause.",
+      "normalized": "Contractor debt amounts shall be due at the earliest of: (A) the date fixed under the contract, or (B) the date of first written demand for payment.",
+      "section_ref": "52.212-4(i)(5)(v)",
+      "page": 33,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The interest charge shall be computed for the actual number of calendar days involved beginning on the due date and ending on- (A) The date on which the designated office receives payment from the Contractor;",
+      "normalized": "Found by the coverage check and not by the reader: The interest charge shall be computed for the actual number of calendar days involved beginning on the due date and ending on- (A) The date on which the designated office receives payment from the Contractor;",
+      "section_ref": "52.212-4 (i)(5)(vi)",
+      "page": 33,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The Contractor shall furnish to the Government, when and if ordered, the supplies or services specified in the Schedule up to and including the quantity designated in the Schedule as the \"maximum.\"",
+      "normalized": "Contractor shall furnish ordered supplies/services up to the maximum quantity designated in the Schedule.",
+      "section_ref": "52.216-21(b)",
+      "page": 41,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Work performed by the small business protégé in the joint venture must be more than administrative functions.",
+      "normalized": "The small business protégé must perform more than administrative functions within the joint venture's work.",
+      "section_ref": null,
+      "page": 43,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Work performed by the 8(a) participants in the joint venture must be more than administrative functions.",
+      "normalized": "The 8(a) participant(s) must perform more than administrative functions within the joint venture's work.",
+      "section_ref": null,
+      "page": 43,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "If the Contractor does not have representations and certifications in SAM, or does not have a representation in SAM for the NAICS code applicable to this contract, the Contractor is required to complete the following rerepresentation and submit it to the contracting office, along with the contract number and the date on which the rerepresentation was completed:",
+      "normalized": "If the Contractor lacks current SAM representations/certifications for the applicable NAICS code, the Contractor must complete the rerepresentation and submit it to the contracting office with the contract number and completion date.",
+      "section_ref": null,
+      "page": 45,
+      "verb": "required",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "[The Contractor shall enter the name and unique entity identifier of each party to the joint venture: _____.]",
+      "normalized": "If representing as a WOSB joint venture, the Contractor must enter the name and unique entity identifier of each joint venture party.",
+      "section_ref": null,
+      "page": 45,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "[The Contractor shall enter the name and unique entity identifier of each party to the joint venture: _____.]",
+      "normalized": "If representing as an EDWOSB joint venture, the Contractor must enter the name and unique entity identifier of each joint venture party.",
+      "section_ref": null,
+      "page": 45,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "[The Contractor shall enter the name and unique entity identifier of each party to the joint venture: _____.]",
+      "normalized": "If representing as an SDVOSB joint venture, the Contractor must enter the name and unique entity identifier of each joint venture party.",
+      "section_ref": null,
+      "page": 45,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "[The Contractor shall enter the name and unique entity identifier of each party to the joint venture: _____.]",
+      "normalized": "If representing as a HUBZone joint venture, the Contractor must enter the name and unique entity identifier of each joint venture party.",
+      "section_ref": null,
+      "page": 45,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Each HUBZone small business concern participating in the HUBZone joint venture must be certified as a HUBZone concern.",
+      "normalized": "Each HUBZone small business concern in the HUBZone joint venture must be certified as a HUBZone concern.",
+      "section_ref": null,
+      "page": 45,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Unless an exception applies or the Government grants a waiver, contractors are prohibited from knowingly engaging in any significant transaction (i.e., over $15,000) with Iran’s Revolutionary Guard Corps or any of its officials, agents, or affiliates, the property and interests in property of which are blocked according to the International Emergency Economic Powers Act (section 6(b)(1)(B) of Iran Sanctions Act (50 U.S.C. 1701 note)).",
+      "normalized": "Unless an exception applies or a waiver is granted, the contractor shall not engage in significant transactions (over $15,000) with Iran's Revolutionary Guard Corps or its officials, agents, or affiliates.",
+      "section_ref": "SECTION C",
+      "page": 53,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Unless the Government has issued an applicable waiver, contractors shall not provide or use as part of the performance of the contract any covered article, or any products or services produced or provided by a source, if the covered article or the source is prohibited by an applicable FASCSA order as follows:\n(i) For solicitations and contracts awarded by a Department of Defense contracting office, DoD FASCSA orders apply.\n(ii) For all other solicitations and contracts, DHS FASCSA orders apply.",
+      "normalized": "Unless a waiver is issued, the contractor shall not provide or use any covered article or product/service from a source prohibited by an applicable FASCSA order; (i) DoD FASCSA orders apply to DoD-awarded contracts, (ii) DHS FASCSA orders apply to all other contracts.",
+      "section_ref": "SECTION C",
+      "page": 53,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The contractor shall conduct a reasonable inquiry to determine if there are any prohibited products or services.",
+      "normalized": "The contractor shall conduct a reasonable inquiry to determine if there are any prohibited products or services.",
+      "section_ref": "SECTION C",
+      "page": 53,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(2) If the Contractor identifies a new FASCSA order(s) that could impact their supply chain,\nthen the Contractor shall conduct a reasonable inquiry to identify whether a covered article or\nproduct or service produced or provided by a source subject to the FASCSA order(s) was\nprovided to the Government or used during contract performance.",
+      "normalized": "If the Contractor identifies a new FASCSA order that could impact its supply chain, it shall conduct a reasonable inquiry regarding covered articles/sources.",
+      "section_ref": null,
+      "page": 55,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "For indefinite delivery contracts, the\nContractor shall report to both the contracting office for the indefinite delivery contract and the\ncontracting office for any affected order.",
+      "normalized": "For indefinite delivery contracts, the Contractor shall report to both the IDIQ contracting office and the contracting office for any affected order.",
+      "section_ref": null,
+      "page": 55,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The offeror shall enter the name and unique entity identifier of each party to the joint venture: _________________.",
+      "normalized": "If offeror is a small business joint venture, offeror shall enter the name and unique entity identifier of each party to the joint venture.",
+      "section_ref": "Section E (c)(1)",
+      "page": 64,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The offeror shall enter the name and unique entity identifier of each party to the joint venture: _________________.",
+      "normalized": "If offeror is a WOSB joint venture under 13 CFR 127.506(a)-(c), offeror shall enter the name and unique entity identifier of each party to the joint venture.",
+      "section_ref": "Section E (c)(3)",
+      "page": 64,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "[The offeror shall enter the name and unique entity identifier of each party to the joint venture:",
+      "normalized": "Found by the coverage check and not by the reader: [The offeror shall enter the name and unique entity identifier of each party to the joint venture:",
+      "section_ref": "52.219-1(c)(4)",
+      "page": 65,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "[The offeror shall enter the name and unique entity identifier of each party to the joint venture: _________________.]",
+      "normalized": "Offeror shall enter the name and unique entity identifier of each party to the SDVOSB joint venture.",
+      "section_ref": "Section E",
+      "page": 65,
+      "verb": "shall",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "[The offeror shall enter the name and unique entity identifier of each party to the joint venture: _________________.]",
+      "normalized": "Offeror shall enter the name and unique entity identifier of each party to the HUBZone joint venture.",
+      "section_ref": "Section E",
+      "page": 65,
+      "verb": "shall",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "If a disclosure is required to be submitted to a contracting office, the offeror shall submit\nthe disclosure as follows:\n(i) If a Department of Defense contracting office, the offeror shall submit the disclosure to\nthe website at https://dibnet.dod.mil.\n(ii) For all other contracting offices, the Offeror shall submit the disclosure to the Contracting\nOfficer.",
+      "normalized": "If a disclosure is required, the offeror shall submit it to the DoD DIBNet website (if a DoD contracting office) or to the Contracting Officer (all other offices).",
+      "section_ref": null,
+      "page": 71,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "If the disclosure provided does not contain any of the information required by paragraph\n(1), and the Offeror later discovers new information that is required by paragraph (1), then the\nOfferor shall submit a subsequent disclosure within 72 hours of discovering the new information.",
+      "normalized": "If the Offeror later discovers new information required by paragraph (1) that was missing from its original disclosure, it shall submit a subsequent disclosure within 72 hours of discovery.",
+      "section_ref": null,
+      "page": 71,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    }
+  ],
+  "scheduleRows": 0,
+  "sectionScheme": {
+    "allowedPrefixes": [
+      "SOW"
+    ],
+    "specSections": [],
+    "ucfSections": [
+      "SECTION B",
+      "SECTION C",
+      "SECTION D",
+      "SECTION E"
+    ],
+    "clauseHeadings": 36
+  },
+  "runningLinesStripped": 144,
+  "pageBreakJoins": 11,
+  "garbledPages": 0,
+  "unreadableReason": null,
+  "dropped": {
+    "total": 2,
+    "verbatimNotFound": 2,
+    "pageOutOfRange": 0,
+    "invalidShape": 0,
+    "mangled": 0
+  },
+  "reviewFlagged": 91,
+  "coverage": {
+    "verb_occurrences": 213,
+    "captured": 133,
+    "excluded": {
+      "definitional": 0,
+      "government_actor": 10,
+      "schedule": 0
+    },
+    "swept_pages": [
+      5,
+      6,
+      10,
+      33,
+      41,
+      43,
+      45,
+      53,
+      55,
+      64,
+      65,
+      71
+    ],
+    "uncaptured_pages": [
+      5
+    ],
+    "unresolved": 1,
+    "not_processed": [],
+    "unresolved_items": [
+      {
+        "page": 5,
+        "verbs": [
+          "must"
+        ],
+        "count": 1,
+        "sentence": "Must be complaint with Heat (ASTM F 1514) and Light (ASTM F 1515) color stability by color change < 8."
+      }
+    ],
+    "text_layer_gaps": []
+  },
+  "notProcessed": [],
+  "unresolvedBefore": 80,
+  "sweeperNewRows": 0,
+  "sweeperExclusions": [
+    {
+      "page": 71,
+      "quote": "The Contracting Officer will review disclosures provided in paragraph (g) to determine if any applicable waiver may be sought.",
+      "rule": "government-actor"
+    },
+    {
+      "page": 71,
+      "quote": "The Contracting Officer may choose not to pursue a waiver and may instead make an award to an Offeror that does not require a waiver.",
+      "rule": "government-actor"
+    },
+    {
+      "page": 71,
+      "quote": "Upon request, the Contracting Officer will make their full text available.",
+      "rule": "government-actor"
+    },
+    {
+      "page": 71,
+      "quote": "In lieu of submitting the full text of those provisions, the offeror may identify the provision by paragraph identifier and provide the appropriate information with its quotation or offer.",
+      "rule": "permission"
+    },
+    {
+      "page": 41,
+      "quote": "The Government shall order at least the quantity of supplies or services designated in the Schedule as the \"minimum.\"",
+      "rule": "government-actor"
+    },
+    {
+      "page": 10,
+      "quote": "The agency must report promptly to NARA in accordance with 36 CFR 1230.",
+      "rule": "government-actor"
+    },
+    {
+      "page": 33,
+      "quote": "The Contracting Officer will issue a final decision as required by FAR part 33 if—",
+      "rule": "government-actor"
+    },
+    {
+      "page": 33,
+      "quote": "If a demand for payment was previously issued for the debt, the demand for payment included in the final decision shall identify the same due date as the original demand for payment.",
+      "rule": "government-actor"
+    },
+    {
+      "page": 55,
+      "quote": "The inquiry will look at any information in the entity’s possession but does not need to include an internal or third-party audit.",
+      "rule": "government-actor"
+    }
+  ],
+  "cost": {
+    "model": "claude-sonnet-5",
+    "known": true,
+    "inputTokens": 90321,
+    "outputTokens": 254280,
+    "cacheReadTokens": 79772,
+    "cacheCreationTokens": 0,
+    "usd": 1.3696982
+  },
+  "rows": [
+    {
+      "verbatim": "OFFEROR TO COMPLETE BLOCKS 12, 17, 23, 24, & 30",
+      "normalized": "Offeror must complete blocks 12, 17, 23, 24, and 30 of the SF 1449.",
+      "section_ref": null,
+      "page": 1,
+      "verb": "imperative",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Submission of your response shall be received no later than\nAugust 31, 2026 at 1500 PDT at victoria.torres@va.gov.",
+      "normalized": "Offeror's response shall be received no later than August 31, 2026 at 1500 PDT at the listed email.",
+      "section_ref": null,
+      "page": 1,
+      "verb": "shall",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Any question or concerns regarding this solicitation\nshould be forwarded in writing via email to the Point of\nContact listed at Victoria Torres, Contract Specialist,\nvictoria.torres@va.gov by August 24, 2026 at 1500 PDT.",
+      "normalized": "Offeror must forward questions in writing via email to the listed POC by August 24, 2026 at 1500 PDT.",
+      "section_ref": null,
+      "page": 1,
+      "verb": "imperative",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "28. CONTRACTOR IS REQUIRED TO SIGN THIS DOCUMENT AND RETURN _______________",
+      "normalized": "Contractor is required to sign this document and return copies to the issuing office.",
+      "section_ref": null,
+      "page": 1,
+      "verb": "required",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Invoices shall be submitted in arrears:\na. Quarterly []\nb. Semi-Annually []\nc. Other [X] Upon Delivery and Government Acceptance",
+      "normalized": "Contractor shall submit invoices in arrears, per the selected option (Upon Delivery and Government Acceptance).",
+      "section_ref": "B.1",
+      "page": 4,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "All Invoices from the contractor shall be submitted electronically in accordance with VAAR Clause 852.232-72 Electronic Submission of Payment Requests.",
+      "normalized": "Contractor shall submit all invoices electronically per VAAR 852.232-72.",
+      "section_ref": "B.1",
+      "page": 4,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Invoicing shall be in accordance with the requirements of The Department of Veterans Affairs Financial Services Center (VAFSC).",
+      "normalized": "Contractor's invoicing shall comply with VAFSC requirements.",
+      "section_ref": "B.1",
+      "page": 4,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The latest information shall be used for invoicing and payments and may change during the period of performance of this acquisition.",
+      "normalized": "Contractor shall use the latest VAFSC invoicing information, which may change during performance.",
+      "section_ref": "B.1",
+      "page": 4,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The Contractor is required to provide brand name flooring materials.",
+      "normalized": "Contractor is required to provide brand name flooring materials.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The contractor must be able to provide any base materials necessary to replace existing flooring.",
+      "normalized": "Contractor must be able to provide base materials necessary to replace existing flooring.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Luxury Vinyl Plank (LVP)/Luxury Vinyl Tile (LVT) -MetroFlor Deja New San Marcos Oak Pumice\nWash DN1445105",
+      "normalized": "Product specification requirements table covering LVP/LVT, Cove Base, Adhesive, Sheet Vinyl, Carpet Tile, Rubber Flooring, Epoxy Coatings, and VCT, pages 5-8, approximately 70 'Must meet/be' spec items.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Must be Luxury Vinyl Plank (LVP) commercial-grade strength and waterproof properties for high traffic areas.",
+      "normalized": "Found by the coverage check and not by the reader: Must be Luxury Vinyl Plank (LVP) commercial-grade strength and waterproof properties for high traffic areas.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must be a standard ASTM F1700 specification with Class III, Type B classification Must be 9 x 60 in.",
+      "normalized": "Found by the coverage check and not by the reader: Must be a standard ASTM F1700 specification with Class III, Type B classification Must be 9 x 60 in.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must have a wear layer thickness of 0.5mm 20 mil and overall thickness of 2.5 mm (0.098 in.) Must have a Micro-Bevel Edge profile Must meet ASTM E648 Critical Radiant Flux (Radiant Panel) Class I > 0.45 W/Sq.",
+      "normalized": "Found by the coverage check and not by the reader: Must have a wear layer thickness of 0.5mm 20 mil and overall thickness of 2.5 mm (0.098 in.) Must have a Micro-Bevel Edge profile Must meet ASTM E648 Critical Radiant Flux (Radiant Panel) Class I > 0.45 W/Sq.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "rating in accordance with the fire-test-response standard Must meet ASTM F970 static load > 0.5 with static load of 0.005 in., 1,400 psi Must meet ASTM D2047 Coefficient of Friction / Slip Resistance > 0.6 (Dry) Must meet ASTM D4060 Abrasion Resistance Average > 20,000 cycles Must pass ASTM tests for chemical resistance, residential indentation, and flexibility.",
+      "normalized": "Found by the coverage check and not by the reader: rating in accordance with the fire-test-response standard Must meet ASTM F970 static load > 0.5 with static load of 0.005 in., 1,400 psi Must meet ASTM D2047 Coefficient of Friction / Slip Resistance > 0.6 (Dry) Must ...",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must have finish design options including wood, abstract, and stone looks.",
+      "normalized": "Found by the coverage check and not by the reader: Must have finish design options including wood, abstract, and stone looks.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must have an FX3 antimicrobial and floor protection finish.",
+      "normalized": "Found by the coverage check and not by the reader: Must have an FX3 antimicrobial and floor protection finish.",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must meet the Manufacturer’s compatibility guidelines (to preserve warranties) Cove Base- Flexco 6” Wallflowers TS Rubber Base Cove 4’ Gray 036 Base Must meet ASTM F1861 – Resilient Wall Base Type TS, Group 1, Styles A & B Must meet ASTM E648 (NFPA 253) – Critical Radiant Flux Class I, ≥ 0.45 W/cm2",
+      "normalized": "Found by the coverage check and not by the reader: Must meet the Manufacturer’s compatibility guidelines (to preserve warranties) Cove Base- Flexco 6” Wallflowers TS Rubber Base Cove 4’ Gray 036 Base Must meet ASTM F1861 – Resilient Wall Base Type TS, Group 1, Styles ...",
+      "section_ref": "SOW 2",
+      "page": 5,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must meet ASTM E84 – Flammability Class A Must meet ASTM F925 – Chemical Resistance Excellent Must meet ASTM F137 and ASTM F1515 – Flexibility Excellent/ Light Stability ∆E ≤ 8 Achieved NSF/ANSI 332 Level 1 Certification",
+      "normalized": "Found by the coverage check and not by the reader: Must meet ASTM E84 – Flammability Class A Must meet ASTM F925 – Chemical Resistance Excellent Must meet ASTM F137 and ASTM F1515 – Flexibility Excellent/ Light Stability ∆E ≤ 8 Achieved NSF/ANSI 332 Level 1 Certification",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must be solvent free, acrylic adhesive Must be compatible with homogeneous and heterogeneous sheet flooring, LVT, LVP Must meet ATSM F2170:",
+      "normalized": "Found by the coverage check and not by the reader: Must be solvent free, acrylic adhesive Must be compatible with homogeneous and heterogeneous sheet flooring, LVT, LVP Must meet ATSM F2170:",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "80%<, ATSM F1869:6lbs< (moisture vapor emissions) Must have 1 year unopened shelf life Must meet ATSM F710 pH between 7.0-10.0, per ASTM F2170 or ASTM F1869 test standards Must be maintained at 65° to85°F Sheet Vinyl Flooring (Healthcare grade)-Mannington Resillient Sheet including BioSpec MD Must be Homogenous and meet ASTM F1913 Sheet Vinyl Floor Covering without backing Must pass Static Load (ASTM F970) Must pass ASTM F925 tests for chemical resistance, residential indentation, and flexibility.",
+      "normalized": "Found by the coverage check and not by the reader: 80%<, ATSM F1869:6lbs< (moisture vapor emissions) Must have 1 year unopened shelf life Must meet ATSM F710 pH between 7.0-10.0, per ASTM F2170 or ASTM F1869 test standards Must be maintained at 65° to85°F Sheet Vinyl ...",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Must meet ASTM E648 Flooring Radiant Panel Must be< 0.007 Must pass Resistance to Mold/Mildew (ASTM G21/E2180)- PASSES Must be compatible with Mannington Commercial Weld Rods/MCS-42 Chemical Seam Sealer/Mannington Seam Coater for high traffic areas Must pass Resistance to Heat (ASTM Fl514) passes < 8 Delta E Color Change Must pass Smoke Density (ASTM E662) passes Class 1;",
+      "normalized": "Found by the coverage check and not by the reader: Must meet ASTM E648 Flooring Radiant Panel Must be< 0.007 Must pass Resistance to Mold/Mildew (ASTM G21/E2180)- PASSES Must be compatible with Mannington Commercial Weld Rods/MCS-42 Chemical Seam Sealer/Mannington Sea...",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "0.45 watts/cm2 Must meet Flexibility (ASTM Fl37) standards passes 1 1/2' Mandrel - No Crack/Break Must be compatible with all BioSpec Accessories 1500 series.",
+      "normalized": "Found by the coverage check and not by the reader: 0.45 watts/cm2 Must meet Flexibility (ASTM Fl37) standards passes 1 1/2' Mandrel - No Crack/Break Must be compatible with all BioSpec Accessories 1500 series.",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(weld rod, ideal base, wall base) Carpet Tile (Commercial/Healthcare grade) -Mohawk -Must meet modular carpet tile format 24”x24” and 12”x36” (if applicable)",
+      "normalized": "Found by the coverage check and not by the reader: (weld rod, ideal base, wall base) Carpet Tile (Commercial/Healthcare grade) -Mohawk -Must meet modular carpet tile format 24”x24” and 12”x36” (if applicable)",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must meet solution dyed nylon",
+      "normalized": "Found by the coverage check and not by the reader: - Must meet solution dyed nylon",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must be high density tufted for dimensional stability",
+      "normalized": "Found by the coverage check and not by the reader: - Must be high density tufted for dimensional stability",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must be PVC free thermoplastic backing or equivalent",
+      "normalized": "Found by the coverage check and not by the reader: - Must be PVC free thermoplastic backing or equivalent",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must meet ASTM E648 (class 1 or better) and ASTM E662 (smoke density) -CRI Green Label Plus certification , low VOC emissions Rubber Flooring or Rubber Tile -Mannington -Must be commercial thermoset vulcanized rubber flooring -Must be 18”x18”, 24”x24” or 4’x50’ sheet -Must be slip resistant surface suitable for high traffic commercial and healthcare spaces -Must be certified LOW VOC per LEED or FloorScore -Must meet ASTM F1344, ASTM f1859",
+      "normalized": "Found by the coverage check and not by the reader: - Must meet ASTM E648 (class 1 or better) and ASTM E662 (smoke density) -CRI Green Label Plus certification , low VOC emissions Rubber Flooring or Rubber Tile -Mannington -Must be commercial thermoset vulcanized rubbe...",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must meet ASTM E648 Critical Radiant Flux",
+      "normalized": "Found by the coverage check and not by the reader: - Must meet ASTM E648 Critical Radiant Flux",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must pass Smoke Density (ASTM E662)",
+      "normalized": "Found by the coverage check and not by the reader: - Must pass Smoke Density (ASTM E662)",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "- Must meet ASTM D2047 SCOF Epoxy Floor Coatings -Two-component, 100% solids epoxy coating for interior concrete floors.",
+      "normalized": "Found by the coverage check and not by the reader: - Must meet ASTM D2047 SCOF Epoxy Floor Coatings -Two-component, 100% solids epoxy coating for interior concrete floors.",
+      "section_ref": "SOW 2",
+      "page": 6,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "3. Contract Line Items",
+      "normalized": "Contract Line Item (CLIN) schedule listing flooring material categories, units (SF/Job), and included materials for each CLIN, pages 7-8, 7 line items.",
+      "section_ref": "SOW 3",
+      "page": 7,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Deliveries for any Hawaiian Island locations will take place between 8:00am-4:00pm HST (see 7.2).",
+      "normalized": "Contractor deliveries to Hawaiian Island locations must occur between 8:00am-4:00pm HST.",
+      "section_ref": "SOW 7.1",
+      "page": 8,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The Contractor shall replace any rejected materials at no additional cost.",
+      "normalized": "Contractor shall replace any rejected materials at no additional cost.",
+      "section_ref": "SOW 7.1",
+      "page": 9,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Invoices shall reference:\nContract Number\nDelivery Order Number\nContract Line Item\nDescription of flooring materials\nDelivery date and location",
+      "normalized": "Contractor's invoices must reference: Contract Number, Delivery Order Number, Contract Line Item, Description of flooring materials, Delivery date and location.",
+      "section_ref": "SOW 8",
+      "page": 9,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Invoices shall be submitted through the VA Invoice Processing Platform (IPP) unless otherwise directed.",
+      "normalized": "Contractor must submit invoices through the VA Invoice Processing Platform (IPP) unless otherwise directed.",
+      "section_ref": "SOW 8",
+      "page": 9,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "7.2 Geographic locations will include the following:\nVAPIHCS 459 Patterson Rd. Honolulu, HI 96819\n• Bldg. 30, Ambulatory Care Clinic (ACC)\n• Bldg. 32, Parking Structure (PRKG\n• Bldg. 110, Community Living Center (CLC)\n• Bldg. T1, E-Wing (EW)\n• VA Warehouse 3375 Koapaka St Honolulu, HI 96819\n• VA Community Based Outpatient Clinics (CBOC) including:\nWindward VA Clinic- 46-001 Kamehameha Hwy Ste 301 Kaneohe, HI 96744\nHilo VA Clinic- 45 Mohouli St. Hilo, HI 96720\nKona VA Clinic - 73-5618 Maiau St. Ste 200 Kailua-Kona,HI 96740\nMaui VA Clinic - 203 Ho’ohana Street Kahului, HI 96732\nKauai VA Clinic - 4485 Pahe’e Street Ste 150 Lihue, HI 96766\nMolokai VA Clinic - 604 Mauna Loa Hwy Kaunakakai, HI 96748\n• Guam VA Clinic- 498 Chalan Palasyo Agana Heights GU 96910-6427\n• Faleomaveaga Eni Fa’aua’a Hunkin VA Clinic- Fiatele Teo Army Reserve Building\nPago Pago, AS 96799",
+      "normalized": "Contractor's delivery locations will include the listed VAPIHCS facilities and VA/CBOC clinics across Hawaii, Guam, and American Samoa.",
+      "section_ref": "SOW 7.2",
+      "page": 9,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Contractor(s) shall comply with all applicable records management laws and regulations, as well as National Archives and Records Administration (NARA) records policies, including but not limited to the Federal Records Act (44 U.S.C. chs. 21, 29, 31, 33), NARA regulations at 36 CFR Chapter XII Subchapter B, and those policies associated with the safeguarding of records covered by the Privacy Act of 1974 (5 U.S.C. 552a). These policies include the preservation of all records, regardless of form or characteristics, mode of transmission, or state of completion.",
+      "normalized": "Contractor must comply with applicable records management laws, NARA policies, Federal Records Act, 36 CFR Chapter XII, and Privacy Act safeguards.",
+      "section_ref": "SOW 9.C.1",
+      "page": 10,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "In accordance with 36 CFR 1222.32, all data created for Government use and delivered to, or falling under the legal control of, the Government are Federal records subject to the provisions of 44 U.S.C. chapters 21, 29, 31, and 33, the Freedom of Information Act (FOIA) (5 U.S.C. 552), as amended, and the Privacy Act of 1974 (5 U.S.C. 552a), as amended and must be managed and scheduled for disposition only as permitted by statute or regulation.",
+      "normalized": "Data created for Government use/delivered to Government must be managed and scheduled for disposition only as permitted by statute or regulation.",
+      "section_ref": "SOW 9.C.2",
+      "page": 10,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "In accordance with 36 CFR 1222.32, Contractor shall maintain all records created for Government use or created in the course of performing the contract and/or delivered to, or under the legal control of the Government and must be managed in accordance with Federal law. Electronic records and associated metadata must be accompanied by sufficient technical documentation to permit understanding and use of the records and data.",
+      "normalized": "Contractor must maintain all records created for or delivered to the Government, managed per Federal law, with electronic records accompanied by sufficient technical documentation.",
+      "section_ref": "SOW 9.C.3",
+      "page": 10,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "[FACILITY] and its contractors are responsible for preventing the alienation or unauthorized destruction of records, including all forms of mutilation.",
+      "normalized": "Contractor is responsible for preventing alienation or unauthorized destruction of records, including mutilation.",
+      "section_ref": "SOW 9.C.4",
+      "page": 10,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Records may not be removed from the legal custody of VAPIHCS or destroyed except for in accordance with the provisions of the agency records schedules and with the written concurrence of the Head of the Contracting Activity.",
+      "normalized": "Records must not be removed from VAPIHCS legal custody or destroyed except per agency records schedules and with written concurrence of the Head of the Contracting Activity.",
+      "section_ref": "SOW 9.C.4",
+      "page": 10,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "In the event of any unlawful or accidental removal, defacing, alteration, or destruction of records, Contractor must report to VAPIHCS The agency must report promptly to NARA in accordance with 36 CFR 1230.",
+      "normalized": "Found by the coverage check and not by the reader: In the event of any unlawful or accidental removal, defacing, alteration, or destruction of records, Contractor must report to VAPIHCS The agency must report promptly to NARA in accordance with 36 CFR 1230.",
+      "section_ref": "SOW 9.C.4",
+      "page": 10,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The Contractor(s) shall immediately notify the appropriate Contracting Officer upon discovery of any inadvertent or unauthorized disclosures of information, data, documentary materials, records or equipment.",
+      "normalized": "Contractor must immediately notify the Contracting Officer upon discovery of any inadvertent or unauthorized disclosure of information, data, records, or equipment.",
+      "section_ref": "SOW 9.C.5",
+      "page": 10,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall ensure that the appropriate personnel, administrative, technical, and physical safeguards are established to ensure the security and confidentiality of this information, data, documentary material, records and/or equipment is properly protected.",
+      "normalized": "Contractor must ensure appropriate personnel, administrative, technical, and physical safeguards are established to protect information, data, records, and equipment.",
+      "section_ref": "SOW 9.C.5",
+      "page": 10,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall not remove material from Government facilities or systems, or facilities or systems operated or maintained on the Government’s behalf, without the express written permission of the Head of the Contracting Activity.",
+      "normalized": "Contractor must not remove material from Government facilities or systems without express written permission of the Head of the Contracting Activity.",
+      "section_ref": "SOW 9.C.5",
+      "page": 11,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "When information, data, documentary material, records and/or equipment is no longer required, it shall be returned to VAPIHCS control or the Contractor must hold it until otherwise directed.",
+      "normalized": "When information/data/records/equipment is no longer required, Contractor must return it to VAPIHCS control or hold it until otherwise directed.",
+      "section_ref": "SOW 9.C.5",
+      "page": 11,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Items returned to the Government shall be hand carried, mailed, emailed, or securely electronically transmitted to the Contracting Officer or address prescribed in the [contract vehicle].",
+      "normalized": "Items returned to the Government must be hand carried, mailed, emailed, or securely electronically transmitted to the Contracting Officer or prescribed address.",
+      "section_ref": "SOW 9.C.5",
+      "page": 11,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Destruction of records is EXPRESSLY PROHIBITED unless in accordance with Paragraph (4).",
+      "normalized": "Contractor must not destroy records except in accordance with Paragraph (4).",
+      "section_ref": "SOW 9.C.5",
+      "page": 11,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor(s) is required to obtain the Contracting Officer's approval prior to engaging in any contractual relationship (sub-contractor) in support of this contract requiring the disclosure of information, documentary material and/or records generated under, or relating to, contracts.",
+      "normalized": "Contractor must obtain Contracting Officer approval before entering any subcontractor relationship involving disclosure of information or records.",
+      "section_ref": "SOW 9.C.6",
+      "page": 11,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor (and any sub-contractor) is required to abide by Government and [FACILITY] guidance for protecting sensitive, proprietary information, classified, and controlled unclassified information.",
+      "normalized": "Contractor and subcontractors must abide by Government and facility guidance for protecting sensitive, proprietary, classified, and controlled unclassified information.",
+      "section_ref": "SOW 9.C.6",
+      "page": 11,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor(s) shall only use Government IT equipment for purposes specifically tied to or authorized by the contract and in accordance with [FACILITY] policy.",
+      "normalized": "Contractor must use Government IT equipment only for contract-authorized purposes and in accordance with facility policy.",
+      "section_ref": "SOW 9.C.7",
+      "page": 11,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor(s) shall not create or maintain any records containing any non-public [FACILITY] information that are not specifically tied to or authorized by the contract.",
+      "normalized": "Contractor must not create or maintain records with non-public facility information not tied to or authorized by the contract.",
+      "section_ref": "SOW 9.C.8",
+      "page": 11,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor(s) shall not retain, use, sell, or disseminate copies of any deliverable that contains information covered by the Privacy Act of 1974 or that which is generally protected from public disclosure by an exemption to the Freedom of Information Act.",
+      "normalized": "Contractor must not retain, use, sell, or disseminate deliverable copies containing Privacy Act or FOIA-exempt protected information.",
+      "section_ref": "SOW 9.C.9",
+      "page": 11,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Any Contractor rights in the data or deliverables must be identified as required by FAR 52.227-11 through FAR 52.227-20.",
+      "normalized": "Contractor must identify any rights it claims in data or deliverables as required by FAR 52.227-11 through 52.227-20.",
+      "section_ref": "SOW 9.C.10",
+      "page": 11,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Training. All Contractor employees assigned to this contract who create, work with, or otherwise handle records are required to take VHA-provided records management training.",
+      "normalized": "All contractor employees handling records must complete VHA-provided records management training.",
+      "section_ref": "SOW 9.C.11",
+      "page": 11,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor is responsible for confirming training has been completed according to agency policies, including initial training and any annual or refresher training.",
+      "normalized": "Contractor is responsible for confirming completion of required initial, annual, and refresher training per agency policies.",
+      "section_ref": "SOW 9.C.11",
+      "page": 11,
+      "verb": "required",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "To the extent an agency requires contractors to complete records management training, the agency must provide the training to the contractor.]",
+      "normalized": "Found by the coverage check and not by the reader: To the extent an agency requires contractors to complete records management training, the agency must provide the training to the contractor.]",
+      "section_ref": "SOW 9.C.11",
+      "page": 11,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "B.2 PRICE/COST SCHEDULE",
+      "normalized": "Price/Cost Schedule table, pages 12-19, listing CLINs 0001-0008, 1001-1008, 2001-2008, 3001-3008 (32 line items: flooring materials and freight/delivery, across Base and Options 1-3).",
+      "section_ref": "SECTION B",
+      "page": 12,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "3001 28,750.00 SF ________________ ________________",
+      "normalized": "Flooring supply/price schedule table, pages 18-22, covering CLINs 3001-3008 and 4001-4008 (16 line items) plus Freight/Delivery CLINs for Option 3 and Option 4 periods.",
+      "section_ref": "Section B",
+      "page": 18,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "B.3 DELIVERY SCHEDULE",
+      "normalized": "Delivery schedule table, pages 22-30, listing ship-to location/quantity/delivery date for items 0001-0008, 1001-1008, 2001-2008, 3001-3008, 4001-4008 (40 items), each instructing the offeror to indicate delivery timeline in its quotation.",
+      "section_ref": "B.3",
+      "page": 22,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The Contractor shall only tender for acceptance those items that conform to the requirements of this contract.",
+      "normalized": "Contractor must tender for acceptance only items conforming to contract requirements.",
+      "section_ref": "52.212-4(b)",
+      "page": 31,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "However, when a third party makes payment (e.g., use of the Governmentwide commercial purchase card), the Contractor may not assign its rights to receive payment under this contract.",
+      "normalized": "If a third party makes payment (e.g., via purchase card), the Contractor may not assign its payment rights under the contract.",
+      "section_ref": "52.212-4(c)",
+      "page": 31,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Changes in the terms and conditions of this contract may be made only by written agreement of the parties.",
+      "normalized": "Contract terms/conditions, including those binding the Contractor, may be changed only by written agreement of the parties.",
+      "section_ref": "52.212-4(d)",
+      "page": 31,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The Contractor shall proceed diligently with performance of this contract, pending final resolution of any dispute arising under the contract.",
+      "normalized": "Contractor must proceed diligently with contract performance while any dispute is pending resolution.",
+      "section_ref": "52.212-4(e)",
+      "page": 31,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall be liable for default unless nonperformance is caused by an occurrence beyond the reasonable control of the Contractor and without its fault or negligence.",
+      "normalized": "Contractor is liable for default unless nonperformance is caused by an occurrence beyond its reasonable control and without its fault or negligence.",
+      "section_ref": "52.212-4(f)",
+      "page": 31,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "When an excusable delay occurs, the Contractor shall—\n(1) Notify the Contracting Officer in writing as soon as possible;",
+      "normalized": "Upon an excusable delay, Contractor must notify the Contracting Officer in writing as soon as possible (item 1 of 3).",
+      "section_ref": "52.212-4(f)",
+      "page": 31,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Failure of the parties to this contract to reach agreement on any request for equitable adjustment, claim, appeal or action arising under or relating to this contract shall be a dispute to be resolved in accordance with the clause FAR 52.233-1, Disputes, which is incorporated in this contract by reference.",
+      "normalized": "Found by the coverage check and not by the reader: Failure of the parties to this contract to reach agreement on any request for equitable adjustment, claim, appeal or action arising under or relating to this contract shall be a dispute to be resolved in accordance wi...",
+      "section_ref": "52.212-4 (e)",
+      "page": 31,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(2) Remedy the delay as quickly as possible; and\n(3) Notify the Contracting Officer when the occurrence is over.",
+      "normalized": "Upon an excusable delay, Contractor must remedy the delay quickly and notify the Contracting Officer when it ends (items 2-3 of 3).",
+      "section_ref": "52.212-4(f)",
+      "page": 32,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The Contractor shall submit invoices to the address designated in the contract to receive invoices.",
+      "normalized": "Contractor must submit invoices to the contract-designated invoice address.",
+      "section_ref": "52.212-4(g)",
+      "page": 32,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "An invoice must include the information required by 5 CFR part 1315.9(b).",
+      "normalized": "Each invoice must include the information required by 5 CFR part 1315.9(b).",
+      "section_ref": "52.212-4(g)",
+      "page": 32,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall indemnify the Government and its officers, employees, and agents against liability, including costs, for actual or alleged direct or contributory infringement of, or inducement to infringe, any United States or foreign patent, trademark, or copyright, arising out of the performance of this contract, provided the Contractor is reasonably notified of such claims and proceedings.",
+      "normalized": "Contractor must indemnify the Government against patent/trademark/copyright infringement liability arising from contract performance, provided it is reasonably notified of such claims and proceedings.",
+      "section_ref": "52.212-4(h)",
+      "page": 32,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "If the Contractor becomes aware of a duplicate contract financing or invoice payment or that the Government has otherwise overpaid on a contract financing or invoice payment, the Contractor shall—\n(i) Remit the overpayment amount to the payment office cited in the contract along with a description of the overpayment including the—\n(A) Circumstances of the overpayment (e.g., duplicate payment, erroneous payment, liquidation errors, date(s) of overpayment);\n(B) Affected contract number and delivery order number, if applicable;\n(C) Affected line item or subline item, if applicable;\n(D) Contractor point of contact; and\n(ii) Provide a copy of the remittance and supporting documentation to the Contracting Officer.",
+      "normalized": "If Contractor becomes aware of a duplicate or overpayment on a contract financing/invoice payment, it must remit the overpayment with specified supporting details to the payment office and provide a copy of the remittance and documentation to the Contracting Officer.",
+      "section_ref": "52.212-4(i)(4)",
+      "page": 32,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "All amounts that become payable by the Contractor to the Government under this\ncontract shall bear simple interest from the date due until paid unless paid within 30 days of\nbecoming due.",
+      "normalized": "Amounts payable by the Contractor to the Government shall bear simple interest from the due date until paid, unless paid within 30 days of becoming due.",
+      "section_ref": "52.212-4(i)(5)(i)",
+      "page": 32,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Payment shall be made for items accepted by the Government that have been delivered to the delivery destinations set forth in this contract.",
+      "normalized": "Found by the coverage check and not by the reader: Payment shall be made for items accepted by the Government that have been delivered to the delivery destinations set forth in this contract.",
+      "section_ref": "52.212-4 (i)(1)",
+      "page": 32,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "In connection with any discount offered for early payment, time shall be computed from the date of the invoice.",
+      "normalized": "Found by the coverage check and not by the reader: In connection with any discount offered for early payment, time shall be computed from the date of the invoice.",
+      "section_ref": "52.212-4 (i)(3)",
+      "page": 32,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "For the purpose of computing the discount earned, payment shall be considered to have been made on the date that appears on the payment check or the specified payment date if an electronic funds transfer payment is made.",
+      "normalized": "Found by the coverage check and not by the reader: For the purpose of computing the discount earned, payment shall be considered to have been made on the date that appears on the payment check or the specified payment date if an electronic funds transfer payment is made.",
+      "section_ref": "52.212-4 (i)(3)",
+      "page": 32,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The interest rate shall be the interest rate established by the Secretary of the",
+      "normalized": "Found by the coverage check and not by the reader: The interest rate shall be the interest rate established by the Secretary of the",
+      "section_ref": "52.212-4(i)(5)(i)",
+      "page": 32,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(v) Amounts shall be due at the earliest of the following dates:\n(A) The date fixed under this contract.\n(B) The date of the first written demand for payment, including any demand for payment\nresulting from a termination for cause.",
+      "normalized": "Debt amounts owed by the Contractor are due at the earliest of: (A) the date fixed under the contract, or (B) the date of the first written demand for payment.",
+      "section_ref": "52.212-4 (i)(5)(v)",
+      "page": 33,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(j) Risk of loss. Unless the contract specifically provides otherwise, risk of loss or damage to\nthe supplies provided under this contract shall remain with the Contractor until, and shall pass to\nthe Government upon—\n(1) Delivery of the supplies to a carrier, if transportation is f.o.b. origin; or",
+      "normalized": "Risk of loss/damage to supplies shall remain with the Contractor until delivery to a carrier (f.o.b. origin) or to the Government at destination (f.o.b. destination); item (1) origin case.",
+      "section_ref": "52.212-4(j)",
+      "page": 33,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "If a demand for payment was previously issued for the debt, the demand for payment included in the final decision shall identify the same due date as the original demand for payment.",
+      "normalized": "Found by the coverage check and not by the reader: If a demand for payment was previously issued for the debt, the demand for payment included in the final decision shall identify the same due date as the original demand for payment.",
+      "section_ref": "52.212-4 (i)(5)(iv)",
+      "page": 33,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(vi) The interest charge shall be computed for the actual number of calendar days involved\nbeginning on the due date and ending on-\n(A) The date on which the designated office receives payment from the Contractor;\n(B) The date of issuance of a Government check to the Contractor from which an amount\notherwise payable has been withheld as a credit against the contract debt; or\n(C) The date on which an amount withheld and applied to the contract debt would\notherwise have become payable to the Contractor.",
+      "normalized": "Interest charges on Contractor debt are computed for the actual number of calendar days from the due date to one of the listed ending dates.",
+      "section_ref": "52.212-4 (i)(5)(vi)",
+      "page": 33,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(2) Delivery of the supplies to the Government at the destination specified in the contract, if\ntransportation is f.o.b. destination.",
+      "normalized": "Risk of loss passes to the Government upon delivery to the Government at destination, if transportation is f.o.b. destination (continuation of list from prior page).",
+      "section_ref": "52.212-4(j)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "In the event of such\ntermination, the Contractor shall immediately stop all work and shall immediately cause any and\nall of its suppliers and subcontractors to cease work.",
+      "normalized": "Upon termination for convenience, the Contractor shall immediately stop all work and cause its suppliers and subcontractors to cease work.",
+      "section_ref": "52.212-4(l)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor warrants and implies that the items delivered under this contract\nare merchantable and fit for use for the particular purpose described in this contract.",
+      "normalized": "Contractor warrants that items delivered are merchantable and fit for their described purpose.",
+      "section_ref": "52.212-4(o)",
+      "page": 34,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "In the event of termination for cause, the Government shall not be liable to the Contractor for\nany amount for supplies or services not accepted, and the Contractor shall be liable to the\nGovernment for any and all rights and remedies provided by law.",
+      "normalized": "Upon termination for cause, the Contractor shall be liable to the Government for any and all rights and remedies provided by law.",
+      "section_ref": "52.212-4(m)",
+      "page": 34,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Subject to the terms of this contract, the Contractor shall be paid a percentage of the contract price reflecting the percentage of the work performed prior to the notice of termination, plus reasonable charges the Contractor can demonstrate to the satisfaction of the Government using its standard record keeping system, have resulted from the termination.",
+      "normalized": "Found by the coverage check and not by the reader: Subject to the terms of this contract, the Contractor shall be paid a percentage of the contract price reflecting the percentage of the work performed prior to the notice of termination, plus reasonable charges the Co...",
+      "section_ref": "52.212-4(l)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The Contractor shall not be required to comply with the cost accounting standards or contract cost principles for this purpose.",
+      "normalized": "Found by the coverage check and not by the reader: The Contractor shall not be required to comply with the cost accounting standards or contract cost principles for this purpose.",
+      "section_ref": "52.212-4(l)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The Contractor shall not be paid for any work performed or costs incurred which reasonably could have been avoided.",
+      "normalized": "Found by the coverage check and not by the reader: The Contractor shall not be paid for any work performed or costs incurred which reasonably could have been avoided.",
+      "section_ref": "52.212-4(l)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "If it is determined that the Government improperly terminated this contract for default, such termination shall be deemed a termination for convenience.",
+      "normalized": "Found by the coverage check and not by the reader: If it is determined that the Government improperly terminated this contract for default, such termination shall be deemed a termination for convenience.",
+      "section_ref": "52.212-4(m)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Unless specified elsewhere in this contract, title to items furnished under this contract shall pass to the Government upon acceptance, regardless of when or where the Government takes physical possession.",
+      "normalized": "Found by the coverage check and not by the reader: Unless specified elsewhere in this contract, title to items furnished under this contract shall pass to the Government upon acceptance, regardless of when or where the Government takes physical possession.",
+      "section_ref": "52.212-4 (n)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Any inconsistencies in this solicitation or contract shall be resolved by giving precedence in the following order:",
+      "normalized": "Found by the coverage check and not by the reader: Any inconsistencies in this solicitation or contract shall be resolved by giving precedence in the following order:",
+      "section_ref": "52.212-4 (r)",
+      "page": 34,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(2) The Contractor shall make available at its offices, at all reasonable times, the records,\nmaterials, and other evidence for examination, audit, or reproduction, until 3 years after final\npayment under this contract or for any shorter period specified in FAR part 4, longer period required by statute, or periods specified in other clauses of this contract.",
+      "normalized": "Contractor shall make records available at its offices at all reasonable times for examination/audit until 3 years after final payment or other specified period.",
+      "section_ref": "52.212-4(t)(2)",
+      "page": 35,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Except as stated in paragraph (s)(2) of this clause, when any supply or service acquired under this contract is subject to any End User License Agreement (EULA), Terms of Service (TOS), or similar legal instrument or agreement, that includes any clause requiring the Government to indemnify the Contractor or any person or entity for damages, costs, fees, or any other loss or liability that would create an Anti-Deficiency Act violation (31 U.S.C. 1341), the following shall govern:",
+      "normalized": "Found by the coverage check and not by the reader: Except as stated in paragraph (s)(2) of this clause, when any supply or service acquired under this contract is subject to any End User License Agreement (EULA), Terms of Service (TOS), or similar legal instrument or ...",
+      "section_ref": "52.212-4 (s)(1)",
+      "page": 35,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The Comptroller General of the United States, or an authorized representative of the Comptroller General, shall have access to and right to examine any of the Contractor’s directly pertinent records involving transactions related to this contract.",
+      "normalized": "Found by the coverage check and not by the reader: The Comptroller General of the United States, or an authorized representative of the Comptroller General, shall have access to and right to examine any of the Contractor’s directly pertinent records involving transact...",
+      "section_ref": "52.212-4 (t)(1)",
+      "page": 35,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "If this contract is\ncompletely or partially terminated, the records relating to the work terminated shall be made\navailable for 3 years after any resulting final termination settlement.",
+      "normalized": "If the contract is terminated, records relating to terminated work shall be made available for 3 years after final termination settlement.",
+      "section_ref": "52.212-4(t)(2)",
+      "page": 36,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Records relating to appeals\nunder the disputes clause or to litigation or the settlement of claims arising under or relating to\nthis contract shall be made available until such appeals, litigation, or claims are finally resolved.",
+      "normalized": "Records relating to appeals, litigation, or claim settlement shall be made available until finally resolved.",
+      "section_ref": "52.212-4(t)(2)",
+      "page": 36,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "If the offeror checked \"has\" in paragraph (b) of this provision, the offeror represents, by submission of this offer, that the information it has entered in the Federal Awardee Performance and Integrity Information System (FAPIIS) is current, accurate, and complete as of the date of submission of this offer with regard to the following information:\n(1) Whether the offeror, and/or any of its principals, has or has not, within the last five years, in\nconnection with the award to or performance by the offeror of a Federal contract or grant, been the\nsubject of a proceeding, at the Federal or State level that resulted in any of the following\ndispositions:\n(i) In a criminal proceeding, a conviction.\n(ii) In a civil proceeding, a finding of fault and liability that results in the payment of a monetary\nfine, penalty, reimbursement, restitution, or damages of $5,000 or more.\n(iii) In an administrative proceeding, a finding of fault and liability that results in–\n(A) The payment of a monetary fine or penalty of $5,000 or more; or\n(B) The payment of a reimbursement, restitution, or damages in excess of $100,000.\n(iv) In a criminal, civil, or administrative proceeding, a disposition of the matter by consent or\ncompromise with an acknowledgment of fault by the Contractor if the proceeding could have led\nto any of the outcomes specified in paragraphs (c)(1)(i), (c)(1)(ii), or (c)(1)(iii) of this provision.\n(2) If the offeror has been involved in the last five years in any of the occurrences listed in (c)(1) of\nthis provision, whether the offeror has provided the requested information with regard to each\noccurrence.",
+      "normalized": "If the offeror checked 'has' in paragraph (b), the offeror represents that FAPIIS information is current, accurate and complete, covering listed proceeding dispositions and prior reporting.",
+      "section_ref": "52.209-6(c)",
+      "page": 37,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The offeror shall post the information in paragraphs (c)(1)(i) through (c)(1)(iv) of this provision in FAPIIS as\nrequired through maintaining an active registration in the System for Award Management, which can be accessed\nvia https://www.sam.gov (see 52.204-7).",
+      "normalized": "Offeror shall post the FAPIIS information in paragraphs (c)(1)(i)-(iv) by maintaining an active SAM registration.",
+      "section_ref": "52.209-6(d)",
+      "page": 37,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(a) The Contractor shall update the information in the Federal Awardee Performance and Integrity Information\nSystem (FAPIIS) on a semi-annual basis, throughout the life of the contract, by posting the required information in\nthe System for Award Management via https://www.sam.gov.",
+      "normalized": "Contractor shall update FAPIIS information semi-annually throughout contract life via SAM.gov.",
+      "section_ref": "52.209-9(a)",
+      "page": 38,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The contractor must cite 52.209-9 and request removal within 7 calendar days of the posting to FAPIIS.",
+      "normalized": "Contractor must cite clause 52.209-9 and request removal of disputed FAPIIS posting within 7 calendar days.",
+      "section_ref": "52.209-9(c)(1)",
+      "page": 38,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "In the event the Contractor becomes either an inverted domestic corporation, or a subsidiary of an inverted domestic corporation during contract performance, the Contractor shall give written notice to the Contracting Officer within five business days from the date of the inversion event.",
+      "normalized": "If Contractor becomes an inverted domestic corporation or subsidiary, Contractor shall notify the Contracting Officer in writing within 5 business days.",
+      "section_ref": "52.209-10(d)",
+      "page": 39,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Any supplies and services to be furnished under this contract shall be ordered by issuance of delivery orders or task orders by the individuals or activities designated in the Schedule.",
+      "normalized": "Found by the coverage check and not by the reader: Any supplies and services to be furnished under this contract shall be ordered by issuance of delivery orders or task orders by the individuals or activities designated in the Schedule.",
+      "section_ref": "52.216-18 (a)",
+      "page": 39,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "In the event of conflict between a delivery order or task order and this contract, the contract shall control.",
+      "normalized": "Found by the coverage check and not by the reader: In the event of conflict between a delivery order or task order and this contract, the contract shall control.",
+      "section_ref": "52.216-18 (b)",
+      "page": 39,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Notwithstanding paragraphs (b) and (c) of this section, the Contractor shall honor any order exceeding the maximum order limitations in paragraph (b), unless that order (or orders) is returned to the ordering office within 3 days after issuance, with written notice stating the Contractor's intent not to ship the item (or items) called for and the reasons.",
+      "normalized": "Contractor shall honor orders exceeding maximum order limits unless returned to the ordering office within 3 days with written notice of intent not to ship, stating reasons.",
+      "section_ref": "52.216-21(d)",
+      "page": 40,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The option provision may be exercised more than once, but the total extension of performance hereunder shall not exceed 6 months.",
+      "normalized": "Total extension of performance under the option provision shall not exceed 6 months.",
+      "section_ref": "52.216-21",
+      "page": 40,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Delivery or performance shall be made only as authorized by orders issued in accordance with the Ordering clause.",
+      "normalized": "Contractor delivery or performance shall occur only as authorized by orders issued under the Ordering clause.",
+      "section_ref": "52.216-21(b)",
+      "page": 41,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "The Contractor shall furnish to the Government, when and if ordered, the supplies or services specified in the Schedule up to and including the quantity designated in the Schedule as the \"maximum.\" The Government shall order at least the quantity of supplies or services designated in the Schedule as the \"minimum.\"",
+      "normalized": "Found by the coverage check and not by the reader: The Contractor shall furnish to the Government, when and if ordered, the supplies or services specified in the Schedule up to and including the quantity designated in the Schedule as the \"maximum.\" The Government shal...",
+      "section_ref": "52.216-22 (b)",
+      "page": 41,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "Any order issued during the ordering period of this contract and not completed within that period shall be completed by the Contractor within the time specified in the order, which may include order options to be exercised after the ordering period of this contract but before the end of the period of performance of the order.",
+      "normalized": "Contractor shall complete any order not finished within the ordering period, within the time specified in the order.",
+      "section_ref": "52.216-21(d)",
+      "page": 41,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The contract shall govern the Contractor's and Government's rights and obligations with respect to that order, including options exercised, to the same extent as if the order were completed during the contract's ordering period; provided, that the Contractor shall not be required to make any deliveries under this contract after\n09/13/2031.",
+      "normalized": "Contractor is not required to make deliveries under the contract after 09/13/2031.",
+      "section_ref": "C.8 52.216-22(d)",
+      "page": 41,
+      "verb": "required",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(e) By submission of an offer and execution of a contract, the Contractor agrees that in performance of a contract assigned a North American Industry Classification System (NAICS) code for—\n(1) Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities. Any work that a similarly situated entity further subcontracts will count towards the prime contractor's 50 percent subcontract amount that cannot be exceeded. When a contract includes both services and supplies, the 50 percent limitation shall apply only to the service portion of the contract;\n(2) Supplies (other than procurement from a nonmanufacturer of such supplies), it will not pay more than 50 percent of the amount paid by the Government for contract performance, excluding the cost of materials, to subcontractors that are not similarly situated entities. Any work that a similarly situated entity further subcontracts will count towards the prime contractor's 50 percent subcontract amount that cannot be exceeded. When a contract includes both supplies and services, the 50 percent limitation shall apply only to the supply portion of the contract;\n(3) General construction, it will not pay more than 85 percent of the amount paid by the Government for contract performance, excluding the cost of materials, to subcontractors that are not similarly situated entities. Any work that a similarly situated entity further subcontracts will count towards the prime contractor's 85 percent subcontract amount that cannot be exceeded; or\n(4) Construction by special trade contractors, it will not pay more than 75 percent of the amount paid by the Government for contract performance, excluding the cost of materials, to subcontractors that are not similarly situated entities. Any work that a similarly situated entity further subcontracts will count towards the prime contractor's 75 percent subcontract amount that cannot be exceeded.",
+      "normalized": "By submitting an offer, Contractor agrees to subcontracting limits by NAICS code category: 50% for services, 50% for supplies, 85% for general construction, 75% for special trade construction (amounts paid to non-similarly-situated subcontractors); 4 items in total.",
+      "section_ref": "52.216-21(e)",
+      "page": 42,
+      "verb": "will",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(f) The Contractor shall comply with the limitations on subcontracting as follows:",
+      "normalized": "Contractor shall comply with the limitations on subcontracting as specified (list continues on next page).",
+      "section_ref": "52.216-21(f)",
+      "page": 42,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "An independent contractor shall be considered a subcontractor.",
+      "normalized": "Found by the coverage check and not by the reader: An independent contractor shall be considered a subcontractor.",
+      "section_ref": "52.219-14 (d)",
+      "page": 42,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(1) For contracts, in accordance with paragraphs (c)(1), (2), (3) and (6) of this clause—\n[x] By the end of the base term of the contract and then by the end of each subsequent option period; or\n[] By the end of the performance period for each order issued under the contract.\n(2) For orders, in accordance with paragraphs (c)(4) and (5) of this clause, by the end of the performance period for the order.",
+      "normalized": "Contractor compliance with subcontracting limits is measured by end of base term and each option period (selected), or for orders, by end of the order's performance period.",
+      "section_ref": "52.219-14(f)",
+      "page": 43,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "A joint venture agrees that, in the performance of the contract, the applicable percentage specified in paragraph (e) of this clause will be performed by the aggregate of the joint venture participants.",
+      "normalized": "A joint venture contractor agrees the applicable subcontracting percentage will be performed by the aggregate of joint venture participants.",
+      "section_ref": "52.219-14(g)",
+      "page": 43,
+      "verb": "will",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "In a joint venture comprised of a small business protégé and its mentor approved by the Small Business Administration, the small business protégé shall perform at least 40 percent of the work performed by the joint venture. Work performed by the small business protégé in the joint venture must be more than administrative functions.",
+      "normalized": "In a protégé-mentor joint venture, the small business protégé shall perform at least 40% of the joint venture's work, which must be more than administrative functions.",
+      "section_ref": "52.219-14(g)(1)",
+      "page": 43,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "In an 8(a) joint venture, the 8(a) participant(s) shall perform at least 40 percent of the work performed by the joint venture. Work performed by the 8(a) participants in the joint venture must be more than administrative functions.",
+      "normalized": "In an 8(a) joint venture, the 8(a) participant(s) shall perform at least 40% of the joint venture's work, which must be more than administrative functions.",
+      "section_ref": "52.219-14(g)(2)",
+      "page": 43,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(b) If the Contractor represented that it was a small business concern, a small disadvantaged business concern, or a joint venture that was any of the small business concerns identified in 19.000(a)(3) prior to award of this contract, the Contractor shall rerepresent its size and socioeconomic status according to paragraph (e) of this clause or, if applicable, paragraph (g) of this clause, upon occurrence of any of the following:",
+      "normalized": "If Contractor represented itself as a small/disadvantaged business or qualifying joint venture prior to award, Contractor shall rerepresent its size/socioeconomic status upon occurrence of listed events (list continues on next page).",
+      "section_ref": "52.219-28(b)",
+      "page": 43,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "However, the term does not include contracts that exceed five years in duration because the period of performance has been extended for a cumulative period not to exceed six months under the clause at 52.217-8, Option to Extend Services, or other appropriate authority.",
+      "normalized": "Found by the coverage check and not by the reader: However, the term does not include contracts that exceed five years in duration because the period of performance has been extended for a cumulative period not to exceed six months under the clause at 52.217-8, Option...",
+      "section_ref": "52.219-28 (a)",
+      "page": 43,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "The Contractor shall rerepresent its size status in accordance with the size standard in effect at the time of this rerepresentation that corresponds to the North American Industry Classification System (NAICS) code(s) assigned to this contract.",
+      "normalized": "Contractor shall rerepresent its size status using the size standard in effect at the time, corresponding to the assigned NAICS code(s).",
+      "section_ref": "52.219-28(c)",
+      "page": 44,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Except as provided in paragraph (g) of this clause, the Contractor shall make the representation(s) required by paragraph (b) of this clause by validating or updating all its representations in the Representations and Certifications section of the System for Award Management (SAM) and its other data in SAM, as necessary, to ensure that they reflect the Contractor's current status.",
+      "normalized": "Contractor shall validate or update all representations and data in SAM to reflect its current status, as required by paragraph (b).",
+      "section_ref": "52.219-28(e)",
+      "page": 44,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall notify the contracting officer in writing within the timeframes specified in paragraph (b) of this clause, that the data have been validated or updated, and provide the date of the validation or update.",
+      "normalized": "Contractor shall notify the Contracting Officer in writing, within the timeframes in paragraph (b), that SAM data has been validated/updated, and provide the date.",
+      "section_ref": "52.219-28(e)",
+      "page": 44,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(1) Within 30 days after execution of a novation agreement or within 30 days after\nmodification of the contract to include this clause, if the novation agreement was executed prior\nto inclusion of this clause in the contract.\n(2) Within 30 days after a merger or acquisition that does not require a novation or within 30\ndays after modification of the contract to include this clause, if the merger or acquisition\noccurred prior to inclusion of this clause in the contract.\n(3) For long-term contracts-\n(i) Within 60 to 120 days prior to the end of the fifth year of the contract; and\n(ii) Within 60 to 120 days prior to the date specified in the contract for exercising any option\nthereafter.",
+      "normalized": "Rerepresentation triggers: within 30 days of novation agreement or clause modification; within 30 days of merger/acquisition or clause modification; for long-term contracts, 60-120 days before end of year five and before each subsequent option exercise date; 3 items in total.",
+      "section_ref": "52.219-28(b)",
+      "page": 44,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(g) If the Contractor does not have representations and certifications in SAM, or does not have\na representation in SAM for the NAICS code applicable to this contract, the Contractor is\nrequired to complete the following rerepresentation and submit it to the contracting office, along\nwith the contract number and the date on which the rerepresentation was completed:\n(1) The Contractor represents that it [ ] is, [ ] is not a small business concern under NAICS\nCode 238330 assigned to contract number .\n(2) [Complete only if the Contractor represented itself as a small business concern in\nparagraph (g)(1) of this clause.] The Contractor represents that it [ ] is, [ ] is not, a small\ndisadvantaged business concern as defined in 13 CFR 124.1001.\n(3) Women-owned small business (WOSB) joint venture eligible under the WOSB Program.\nThe Contractor represents that it [ ] is, [ ] is not a joint venture that complies with the\nrequirements of 13 CFR 127.506(a) through (c). [The Contractor shall enter the name and\nunique entity identifier of each party to the joint venture: _____.]\n(4) Economically disadvantaged women-owned small business (EDWOSB) joint venture. The\nContractor represents that it [ ] is, [ ] is not a joint venture that complies with the requirements of\n13 CFR 127.506(a) through (c). [The Contractor shall enter the name and unique entity identifier\nof each party to the joint venture: _____.]\n(5) Service-disabled veteran-owned small business (SDVOSB) joint venture eligible under the\nSDVOSB Program. The Contractor represents that it [ ] is, [ ] is not an SDVOSB joint venture\neligible under the SDVOSB Program that complies with the requirements of 13 CFR 128.402.\n[The Contractor shall enter the name and unique entity identifier of each party to the joint\nventure: _____.]\n(6) HUBZone joint venture eligible under the HUBZone Program. [Complete only if the offeror\nis a HUBZone small business concern.] The offeror represents, as part of its offer, that It [ ] is, [ ]\nis not a HUBZone joint venture that complies with the requirements of 13 CFR 126.616(a)\nthrough (c). [The Contractor shall enter the name and unique entity identifier of each party to the\njoint venture: _____.] Each HUBZone small business concern participating in the HUBZone joint\nventure must be certified as a HUBZone concern.",
+      "normalized": "If Contractor lacks SAM representations/certifications for the applicable NAICS code, Contractor must complete and submit to the contracting office the listed rerepresentations (small business status, SDB, WOSB/EDWOSB/SDVOSB/HUBZone joint venture status) with contract number and completion date; 6 items total.",
+      "section_ref": "52.219-28 (g)",
+      "page": 45,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "[Contractor to sign and date and insert authorized signer's name and title.\n______________________]",
+      "normalized": "Contractor must sign, date, and insert the authorized signer's name and title on the rerepresentation form.",
+      "section_ref": "52.219-28 (g)(6)",
+      "page": 45,
+      "verb": "imperative",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(b) In connection with the performance of work under this contract, the Contractor agrees as\nfollows:\n(1) The Contractor will not engage in any racially discriminatory DEI activities;\n(2) The Contractor will furnish all information and reports, including providing access to\nbooks, records, and accounts, as required by the Contracting Officer, for purposes of\nascertaining compliance with this clause;\n(3) In the event of the Contractor's or a subcontractor's noncompliance with this clause, this\ncontract may be canceled, terminated, or suspended in whole or in part, and the Contractor or\nsubcontractor may be declared ineligible for further Government contracts;\n(4) The Contractor will report any subcontractor's known or reasonably knowable conduct that\nmay violate this clause to the Contracting Officer and take any appropriate remedial actions\ndirected by the Contracting Officer; and\n(5) The Contractor will inform the Contracting Officer if a subcontractor sues the Contractor\nand the suit puts at issue, in any way, the validity of this clause.\n(6) The Contractor recognizes that compliance with the requirements of this clause are\nmaterial to the Government's payment decisions for purposes of 31 U.S.C. 3729(b)(4).",
+      "normalized": "Contractor agrees, in connection with contract performance, to: not engage in racially discriminatory DEI activities; furnish all required information/reports including access to books, records, and accounts as required by the CO; acknowledge possible cancellation/termination/suspension and ineligibility for noncompliance; report subcontractor DEI violations and take CO-directed remedial action; inform the CO of subcontractor suits challenging the clause's validity; and recognize compliance is material to Government payment decisions; 6 items total.",
+      "section_ref": "52.222-90(b)",
+      "page": 46,
+      "verb": "will",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor must include the substance of this clause, including this paragraph (c), in\nsubcontracts at any tier, including those for commercial products and commercial services,\nexcept those where the place of delivery or performance is outside the United States.",
+      "normalized": "Contractor must include the substance of this clause (including paragraph (c)) in all subcontracts at any tier, except those performed outside the United States.",
+      "section_ref": "52.222-90(c)",
+      "page": 46,
+      "verb": "must",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Sensitive compartmented information means classified information concerning or derived from intelligence sources, methods, or analytical processes, which is required to be handled within formal access control systems established by the Director of National Intelligence.",
+      "normalized": "Found by the coverage check and not by the reader: Sensitive compartmented information means classified information concerning or derived from intelligence sources, methods, or analytical processes, which is required to be handled within formal access control systems ...",
+      "section_ref": "52.240-91 (a)(2)",
+      "page": 50,
+      "verb": "required",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "(b) Prohibitions on providing or using specific products or services in performance of contract.\nUnless a waiver or exception applies, the Contractor is prohibited from providing any products\nor services to the Government or using in the performance of the contract any of the following:\n(1) A covered application on any information technology owned or managed by the\nGovernment, or on any information technology used or provided by the Contractor under this\ncontract, including equipment provided by the Contractor’s employees (section 102 of Division R\nof the Consolidated Appropriations Act, 2023 (Pub. L. 117-328));\n(2) A Kaspersky Lab-covered article (Section 1634 of Division A of the National Defense\nAuthorization Act for Fiscal Year 2018 (Pub. L. 115-91));\n(3) Covered telecommunications equipment or services used as a substantial or essential\ncomponent of any system, or as critical technology as part of any system (paragraphs (a)(1)(A)\nof section 889 of the John S. McCain National Defense Authorization Act for Fiscal Year 2019\n(Pub. L. 115-232)). This does not prohibit contractors from providing—\n(i) A service that connects to the facilities of a third-party, such as backhaul, roaming, or\ninterconnection arrangements; or\n(ii) Telecommunications equipment that cannot route or redirect user data traffic or cannot\npermit visibility into any user data or packets that such equipment transmits or otherwise\nhandles.",
+      "normalized": "Unless a waiver/exception applies, Contractor is prohibited from providing/using covered applications, Kaspersky Lab-covered articles, or covered telecom equipment/services as substantial/essential/critical components; 3 prohibited categories listed with telecom carve-outs.",
+      "section_ref": "52.240-91 (b)",
+      "page": 51,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(1) Prohibition. The Contractor is prohibited from—\n(i) Delivering any FASC-prohibited unmanned aircraft system, which includes unmanned\naircraft (i.e., drones) and associated elements (sections 1823 and 1826 of American Security\nDrone Act of 2023, within the National Defense Authorization Act for Fiscal Year 2024, Pub. L.\n118-31, Div. A, Title XVIII, Subtitle B, 41 U.S.C. 3901 note prec.);\n(ii) On or after December 22, 2025, operating a FASC-prohibited unmanned aircraft system\nin the performance of the contract (section 1824 of Pub. L. 118-31); and\n(iii) On or after December 22, 2025, using Federal funds to procure or operate a FASC-\nprohibited unmanned aircraft system (section 1825 of Pub. L. 118-31).",
+      "normalized": "Contractor is prohibited from delivering FASC-prohibited UAS, and from operating or using Federal funds to procure/operate FASC-prohibited UAS on/after Dec 22, 2025; 3 items listed.",
+      "section_ref": "52.240-91 (c)(1)",
+      "page": 51,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall search SAM for the FASC-maintained list of American Security Drone Act—covered foreign entities before proposing, or using in performance of the contract, any unmanned aircraft system.",
+      "normalized": "Contractor shall search SAM for the FASC-maintained list of covered foreign entities before proposing or using any UAS in contract performance.",
+      "section_ref": "52.240-91 (c)(2)",
+      "page": 51,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Also, the Contractor shall ensure any effort or expenditure associated with a FASC-prohibited unmanned aircraft system is consistent with a corresponding exemption, exception, or waiver determination expressly stated in the contract.",
+      "normalized": "Contractor shall ensure any effort/expenditure on a FASC-prohibited UAS is consistent with an exemption/exception/waiver determination expressly stated in the contract.",
+      "section_ref": "52.240-91 (c)(2)",
+      "page": 51,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(i) Unless an applicable waiver has been issued by the Government, the Contractor cannot\nuse any equipment, systems, or services that uses covered telecommunications equipment or\nservices as a substantial or essential component of any system, or as critical technology as part\nof any system (paragraph (a)(1)(B) of section 889 of the John S. McCain National Defense\nAuthorization Act for Fiscal Year 2019 (Pub. L. 115-232)).\n(ii) This prohibition applies to using covered telecommunications equipment or services,\nregardless of whether that use is in performance of work under a Federal contract. This does\nnot prohibit the contractor from using—\n(A) A service that connects to the facilities of a third party, such as backhaul, roaming, or\ninterconnection arrangements; or\n(B) Telecommunications equipment that cannot route or redirect user data traffic or cannot\npermit visibility into any user data or packets that such equipment transmits or otherwise\nhandles.",
+      "normalized": "Unless waived by the Government, Contractor cannot use covered telecom equipment/services as a substantial/essential/critical component of any system, regardless of connection to contract; carve-outs listed.",
+      "section_ref": "52.240-91 (d)(1)(i)",
+      "page": 52,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(i) Except as authorized by the Office of Foreign Assets Control (OFAC) in the Department\nof the Treasury, the Contractor shall not acquire, for use in the performance of this contract, any\nsupplies or services if any proclamation, Executive order, or statute administered by OFAC, or if\nOFAC’s implementing regulations at 31 CFR chapter V, would prohibit such a transaction by a\nperson subject to the jurisdiction of the United States.",
+      "normalized": "Except as OFAC-authorized, Contractor shall not acquire supplies/services for contract performance if prohibited by OFAC-administered proclamations, orders, statutes, or regulations.",
+      "section_ref": "52.240-91 (d)(2)(i)",
+      "page": 52,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(3) Sudan prohibition. The Contractor is prohibited from conducting any restricted business\noperations in Sudan in accordance with Accountability and Divestment Act of 2007 (Pub. L. 110-\n174).",
+      "normalized": "Contractor is prohibited from conducting restricted business operations in Sudan.",
+      "section_ref": "52.240-91 (d)(3)",
+      "page": 53,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(i) Unless an exception applies according to paragraph (d)(4)(iii) or the Government grants a\nwaiver, the contractor shall not engage in certain activities or transactions relating to Iran\n(section 6(b)(1)(A) of Iran Sanctions Act (50 U.S.C. 1701 note).",
+      "normalized": "Unless an exception/waiver applies, Contractor shall not engage in certain activities or transactions relating to Iran.",
+      "section_ref": "52.240-91 (d)(4)(i)",
+      "page": 53,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(ii) Unless an exception applies according to paragraph (d)(4)(iii) or the Government grants\na waiver, contractor shall not export certain sensitive technology to Iran, as determined by the\nPresident, and has an active exclusion in SAM (22 U.S.C. 8515).",
+      "normalized": "Unless an exception/waiver applies, Contractor shall not export certain sensitive technology to Iran, as determined by the President with an active SAM exclusion.",
+      "section_ref": "52.240-91 (d)(4)(ii)",
+      "page": 53,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(iii) The prohibition in paragraphs (d)(4)(i) and (d)(4)(ii) do not apply if the acquisition is\nsubject to trade agreements and the offeror certifies that all the offered products are designated\ncountry end products or designated country construction material (see part 25).",
+      "normalized": "If the acquisition is subject to trade agreements, the offeror must certify all offered products are designated country end products/construction material for the Iran prohibitions not to apply.",
+      "section_ref": "52.240-91 (d)(4)(iii)",
+      "page": 53,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(iv) Unless an exception applies or the Government grants a waiver, contractors are\nprohibited from knowingly engaging in any significant transaction (i.e., over $15,000) with Iran’s\nRevolutionary Guard Corps or any of its officials, agents, or affiliates, the property and interests\nin property of which are blocked according to the International Emergency Economic Powers\nAct (section 6(b)(1)(B) of Iran Sanctions Act (50 U.S.C. 1701 note)).",
+      "normalized": "Unless an exception/waiver applies, contractors are prohibited from knowingly engaging in significant transactions (over $15,000) with Iran's Revolutionary Guard Corps or its officials/agents/affiliates.",
+      "section_ref": "52.240-91 (d)(4)(iv)",
+      "page": 53,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(1) Unless the Government has issued an applicable waiver, contractors shall not provide or\nuse as part of the performance of the contract any covered article, or any products or services\nproduced or provided by a source, if the covered article or the source is prohibited by an\napplicable FASCSA order as follows:\n(i) For solicitations and contracts awarded by a Department of Defense contracting office,\nDoD FASCSA orders apply.\n(ii) For all other solicitations and contracts, DHS FASCSA orders apply.",
+      "normalized": "Unless a Government waiver is issued, contractors shall not provide/use covered articles or source products/services prohibited by an applicable FASCSA order; DoD or DHS orders apply depending on contracting office.",
+      "section_ref": "52.240-91 (e)(1)",
+      "page": 53,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(2) The Contractor shall search for the phrase “FASCSA order” in the System for Award\nManagement (SAM) at https://www.sam.gov to locate applicable FASCSA orders.",
+      "normalized": "Contractor shall search SAM for the phrase \"FASCSA order\" to locate applicable FASCSA orders.",
+      "section_ref": "52.240-91 (e)(2)",
+      "page": 53,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(f)Reasonable inquiry. The contractor shall conduct a reasonable inquiry to determine if there\nare any prohibited products or services.",
+      "normalized": "Contractor shall conduct a reasonable inquiry to determine if there are any prohibited products or services.",
+      "section_ref": "52.240-91 (f)",
+      "page": 53,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The inquiry will look at any information in the entity’s\npossession but does not need to include an internal or third-party audit.",
+      "normalized": "The required reasonable inquiry will consider information in the entity's possession but need not include an internal or third-party audit.",
+      "section_ref": "52.240-91 (f)",
+      "page": 53,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(g) Removal of prohibited products and services. For Federal Supply Schedules,\nGovernmentwide acquisition contracts, multi-agency contracts or any other procurement\ninstrument intended for use by multiple agencies, upon notification from the Contracting Officer,\nduring the performance of the contract, the Contractor shall promptly make any necessary\nchanges or modifications to remove any product or service produced or provided by a source\nthat this clause prohibits.",
+      "normalized": "For FSS/GWAC/multi-agency procurement instruments, upon CO notification, Contractor shall promptly make necessary changes/modifications to remove prohibited products or services.",
+      "section_ref": "52.240-91 (g)",
+      "page": 54,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(1) If the Contractor identifies or is notified by any source, (including a subcontractor at any\ntier), that any product or service provided or used (or to be provided or used) during contract\nperformance does not comply with any prohibition in this clause, then the Contractor shall report\nthe following information, or as much information is known, in writing to the contracting office as\nidentified in paragraph (h)(2) within 72 hours:\n(i) Contract number and order number, if applicable;\n(ii) The specific prohibition the product or service is not complying with;\n(iii) A description of the products or services that the Contractor identifies or has reason to\nsuspect is prohibited (include brand; model number, such as the original equipment\nmanufacturer (OEM) number, manufacturer part number, or wholesaler number; and item\ndescription, as applicable);\n(iv) The entity that produced the product or service (include entity name, unique entity\nidentifier, Contractor and Government Entity (CAGE) code, facilities responsible for design,\nfabrication, assembly, packaging, and test of the product, and whether the entity was the OEM\nor a distributor (provide manufacturer codes and distributor codes used for the product));\n(v) Description of the functionality of the product or service and how that functionality\nimpacts the risk to the product or service;\n(vi) An explanation of any factors relevant to determining if the product or service should be\npermitted by an applicable exception, exemption, or waiver (if the contractor would like the\nGovernment to consider a waiver, and asks for such a waiver);\n(vii) Whether alternative products or services are available that would comply with the\nprohibition;\n(viii) If the product or service is related to item maintenance, include the following\ninformation on the item being maintained:\n(A) Brand;\n(B) Model number, OEM number, manufacturer part number, or wholesaler number; and\n(C) Item description, as applicable.\n(ix) Any readily available information about mitigation actions implemented or\nrecommended.",
+      "normalized": "If Contractor identifies or is notified that a product/service does not comply with a prohibition, Contractor shall report specified information in writing within 72 hours; 9 required report elements listed.",
+      "section_ref": "52.240-91 (h)(1)",
+      "page": 54,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(2) If a report must be submitted to a contracting office, the Contractor shall submit the report\nas follows:\n(i) If a Department of Defense contracting office, the Contractor shall report to the website at\nhttps://dibnet.dod.mil.\n(ii) For all other contracting offices, the Contractor shall report to the Contracting Officer.\n(iii) For indefinite delivery contracts, the Contractor shall report to both the contracting office\nfor the indefinite delivery contract and the contracting office for any affected order.",
+      "normalized": "If a report must be submitted, Contractor shall route it per specified rules: DoD website, the Contracting Officer, or both contracting offices for IDIQ contracts.",
+      "section_ref": "52.240-91 (h)(2)",
+      "page": 55,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(3) If the report provided does not contain any of the information required by paragraph (h)(1)\nof this clause, and the contractor later discovers new information that is required by paragraph\n(h)(1) of this clause, then the contractor shall submit a subsequent report within 72 hours of\ndiscovering the new information.",
+      "normalized": "If the initial report lacks required h(1) information and the contractor later discovers it, Contractor shall submit a subsequent report within 72 hours of discovery.",
+      "section_ref": "52.240-91 (h)(3)",
+      "page": 55,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(4) The contractor shall also report the information in paragraph (h)(1) if the contractor wishes\nto ask for a waiver of the requirements of a new FASCSA order being applied through\nmodification.",
+      "normalized": "If the contractor wishes to ask for a waiver of a new FASCSA order's requirements via modification, Contractor shall also report the h(1) information.",
+      "section_ref": "52.240-91 (h)(4)",
+      "page": 55,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(1) During contract performance, the Contractor shall review SAM at least once every three\nmonths, or as advised by the Contracting Officer, to check for covered articles subject to\nFASCSA order(s), or for products or services produced by a source subject to FASCSA order(s)\nnot currently identified under paragraph (e) of this clause.",
+      "normalized": "During contract performance, Contractor shall review SAM at least once every three months (or as advised by the CO) for covered articles/sources subject to new FASCSA orders.",
+      "section_ref": "52.240-91 (i)(1)",
+      "page": 55,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(2) If the Contractor identifies a new FASCSA order(s) that could impact their supply chain,\nthen the Contractor shall conduct a reasonable inquiry to identify whether a covered article or\nproduct or service produced or provided by a source subject to the FASCSA order(s) was\nprovided to the Government or used during contract performance. The inquiry will look at any\ninformation in the entity’s possession but does not need to include an internal or third-party\naudit.",
+      "normalized": "If Contractor identifies a new FASCSA order impacting its supply chain, Contractor shall conduct a reasonable inquiry to determine if a covered article/source product was provided/used; inquiry limited to information in entity's possession, no audit required.",
+      "section_ref": "52.240-91 (i)(2)",
+      "page": 55,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(3) The Contractor shall submit a report to the contracting office identified in paragraph (h)(2)\nof this clause if the Contractor identifies, including through any notification by a subcontractor at\nany tier, that a covered article or product or service produced or provided by a source was\nprovided to the Government or used during contract performance and is subject to a FASCSA\norder(s).",
+      "normalized": "If Contractor identifies that a covered article/source product was provided/used and is subject to a FASCSA order, Contractor shall submit a report to the contracting office per paragraph (h)(2).",
+      "section_ref": "52.240-91 (i)(3)",
+      "page": 55,
+      "verb": "conditional",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Contractor shall report the following information within 72 hours for each covered article\nor each product or service produced or provided by a source, where the covered article or\nsource is subject to a FASCSA order:\n(i) Contract number and order number, if applicable;\n(ii) Name of the covered article or source subject to a FASCSA order;\n(iii) The specific FASCSA order the product or service does not comply with;\n(iv) The elements of (h)(1)(iii) through (ix) of this clause.",
+      "normalized": "Contractor shall report specified information within 72 hours for each covered article/source subject to a FASCSA order; 4 required report elements listed.",
+      "section_ref": "52.240-91 (i)(3)",
+      "page": 55,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(j) Subcontracts. The Contractor shall insert the substance of this clause, including this\nparagraph (j) but excluding subparagraphs (d)(1) and (i)(1), in all subcontracts and other\ncontractual instruments, including subcontracts for acquiring commercial products or\ncommercial services.",
+      "normalized": "Contractor must insert the substance of this clause (including paragraph (j), excluding (d)(1) and (i)(1)) into all subcontracts and other contractual instruments, including those for commercial products/services.",
+      "section_ref": "52.240-91 (j)",
+      "page": 56,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "No used, refurbished, or remanufactured supplies or equipment/parts shall be provided.",
+      "normalized": "Contractor shall not provide used, refurbished, or remanufactured supplies or equipment/parts.",
+      "section_ref": "C.13(a)",
+      "page": 56,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "No gray market items shall be provided.",
+      "normalized": "Contractor shall not provide gray market items.",
+      "section_ref": "C.13(a)",
+      "page": 56,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "No counterfeit supplies or equipment/ parts shall be provided.",
+      "normalized": "Contractor shall not provide counterfeit supplies or equipment/parts.",
+      "section_ref": "C.13(b)",
+      "page": 56,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Vendor shall be an OEM, authorized dealer, authorized distributor, or authorized reseller for\nthe proposed equipment/system, verified by an authorization letter or other documents from the\nOEM.",
+      "normalized": "Vendor shall be an OEM, authorized dealer, authorized distributor, or authorized reseller for the proposed equipment/system, verified by an authorization letter or other OEM documents.",
+      "section_ref": "C.13(c)",
+      "page": 56,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "All software licensing, warranty and service associated with the equipment/system shall\nbe in accordance with the OEM terms and conditions.",
+      "normalized": "All software licensing, warranty, and service for the equipment/system shall comply with OEM terms and conditions.",
+      "section_ref": "C.13(c)",
+      "page": 56,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "This procurement is for new Original Equipment Manufacturer (OEM) items only.",
+      "normalized": "This procurement is limited to new OEM items only.",
+      "section_ref": "C.13(a)",
+      "page": 56,
+      "verb": "declaration",
+      "category": "performance",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "FAR Title Date\nNumber\n52.203-6 RESTRICTIONS ON SUBCONTRACTOR SALES TO THE JUN 2020\nGOVERNMENT ALTERNATE I (NOV 2021)\n52.203-17 CONTRACTOR EMPLOYEE WHISTLEBLOWER RIGHTS NOV 2023\n52.203-19 PROHIBITION ON REQUIRING CERTAIN INTERNAL JAN 2017\nCONFIDENTIALITY AGREEMENTS OR STATEMENTS\n52.204-13 SYSTEM FOR AWARD MANAGEMENT—MAINTENANCE NOV 2025\n(DEVIATION)\n52.219-6 NOTICE OF TOTAL SMALL BUSINESS SET-ASIDE NOV 2025\n(DEVIATION)",
+      "normalized": "List of FAR/VAAR clauses incorporated by reference, page 57, 28 clauses total (52.203-6 through 852.246-71).",
+      "section_ref": "52.252-6 (b)",
+      "page": 57,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Submit signed and dated offers to the office specified in this solicitation at or before the exact time specified in this solicitation.",
+      "normalized": "Offeror must submit signed and dated offers to the specified office by the exact time stated in the solicitation.",
+      "section_ref": "E.1",
+      "page": 59,
+      "verb": "imperative",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "As a minimum, offers shall include—\n(1) The solicitation number;\n(2) The name, address, telephone number of the Offeror;\n(3) The Offeror’s Unique Entity Identifier (UEI) and, if applicable, Electronic Funds Transfer\n(EFT) indicator;\n(4) Information necessary to evaluate the factors contained in the provision at 52.212-2 or as\ndescribed in the solicitation;\n(5) Responses to provisions that require Offeror completion of information, representations,\nand certifications (other than those collected via the System for Award Management (SAM));\nand\n(6) A statement specifying the extent of agreement with all terms, conditions, and provisions\nincluded in the solicitation and any solicitation amendments.",
+      "normalized": "Offeror shall include, at a minimum, six specified items (solicitation number, Offeror info, UEI/EFT, evaluation info, required representations, and extent-of-agreement statement) in its offer.",
+      "section_ref": "E.1",
+      "page": 59,
+      "verb": "shall",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The Offeror agrees to hold the prices in its offer firm for 60 calendar days from the date specified for receipt of offers, unless another time period is specified in an addendum to the solicitation.",
+      "normalized": "Offeror must hold offered prices firm for 60 calendar days from the date specified for receipt of offers, unless otherwise specified.",
+      "section_ref": "E.1",
+      "page": 59,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Offerors are responsible for submitting offers and any modifications or revisions to the Government office designated in the solicitation by the time specified in the solicitation.",
+      "normalized": "Offerors are responsible for submitting offers and any modifications/revisions to the designated office by the specified time.",
+      "section_ref": "E.1",
+      "page": 59,
+      "verb": "required",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Any offer, modification, or revision received after the time specified for receipt of offers is “late” and will not be considered unless it is received before award is made and the Contracting Officer determines that accepting the late offer would not unduly delay the acquisition.",
+      "normalized": "An offer, modification, or revision received after the specified time is late and will not be considered unless received before award and CO determines no undue delay.",
+      "section_ref": "E.1",
+      "page": 59,
+      "verb": "declaration",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Failure to respond to all the evaluation factors or respond in sufficient detail for the Government to conduct a meaningful evaluation may result in your quote being eliminated from competition prior to evaluation.",
+      "normalized": "Offeror's quote may be eliminated from competition if it fails to respond to all evaluation factors or lacks sufficient detail for meaningful evaluation.",
+      "section_ref": "E.1",
+      "page": 60,
+      "verb": "declaration",
+      "category": "evaluation",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Make note of the solicitation closing date and time listed on the first page of the solicitation.",
+      "normalized": "Offeror must note the solicitation closing date and time on the first page of the solicitation.",
+      "section_ref": "E.1",
+      "page": 60,
+      "verb": "imperative",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "Quote format and content – The quote must have information identifying the quoter, the solicitation number, and the contents as outlined below.",
+      "normalized": "The quote must include information identifying the quoter, the solicitation number, and the contents outlined below.",
+      "section_ref": "E.1",
+      "page": 61,
+      "verb": "must",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The quote must be complete, self-sufficient, and respond directly to the requirements of this solicitation.",
+      "normalized": "The quote must be complete, self-sufficient, and respond directly to the solicitation's requirements.",
+      "section_ref": "E.1",
+      "page": 61,
+      "verb": "must",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "To be considered for award, quotes must include:\nFactor 1: Technical\n- Offeror is technically capable of providing all required line items and provides\nauthorized distributor’s letter for branded flooring materials.\nFactor 2: Delivery\n- Offeror provides an overview of the delivery timeline. Indicate if there are any\nsupply chain and/or long lead timelines.\nFactor 3: Socioeconomic Considerations:\n- In an effort to achieve socioeconomic small business goals, the Government will\nevaluate proposed participation in performance of the contract by Service-Disabled\nVeteran-Owned Small Businesses (“SDVOSB”) and Veteran-Owned Small\nBusinesses (“VOSB”). The following clauses, which are included in the Addendum to\nFAR 52.212-4 in Section C in of this Solicitation, set forth what will be considered\nunder this evaluation factor.\n- VAAR 852.215-70, SDVOSB and VOSB Evaluation Factors (DEC 2009)\n- VAAR 852.215-71, Evaluation Factor Commitments (DEC 2009)\n- VAAR 852.219-76, VA Notice of Limitations on Subcontracting – Certificate of\nCompliance for Supplies and Products (JAN 2023) (DEVIATION)\nFactor 4: Price\n- Complete all contract line-item numbers (CLIN) listed in section B2 Price/Cost\nSchedule.",
+      "normalized": "To be considered for award, quotes must include responses to four factors: Technical, Delivery, Socioeconomic Considerations, and Price (completing all CLINs in section B2).",
+      "section_ref": "E.1",
+      "page": 61,
+      "verb": "must",
+      "category": "evaluation",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(c) If the offeror checked \"has\" in paragraph (b) of this provision, the offeror represents, by\nsubmission of this offer, that the information it has entered in the Federal Awardee Performance\nand Integrity Information System (FAPIIS) is current, accurate, and complete as of the date of\nsubmission of this offer with regard to the following information:\n(1) Whether the offeror, and/or any of its principals, has or has not, within the last five years,\nin connection with the award to or performance by the offeror of a Federal contract or grant,\nbeen the subject of a proceeding, at the Federal or State level that resulted in any of the\nfollowing dispositions:\n(i) In a criminal proceeding, a conviction.\n(ii) In a civil proceeding, a finding of fault and liability that results in the payment of a\nmonetary fine, penalty, reimbursement, restitution, or damages of $5,000 or more.\n(iii) In an administrative proceeding, a finding of fault and liability that results in—\n(A) The payment of a monetary fine or penalty of $5,000 or more; or\n(B) The payment of a reimbursement, restitution, or damages in excess of $100,000.\n(iv) In a criminal, civil, or administrative proceeding, a disposition of the matter by consent or\ncompromise with an acknowledgment of fault by the Contractor if the proceeding could have led\nto any of the outcomes specified in paragraphs (c)(1)(i), (c)(1)(ii), or (c)(1)(iii) of this provision.\n(2) If the offeror has been involved in the last five years in any of the occurrences listed in\n(c)(1) of this provision, whether the offeror has provided the requested information with regard to\neach occurrence.",
+      "normalized": "If the offeror checked 'has' in paragraph (b), it represents that its FAPIIS entries regarding specified proceedings/dispositions in the last five years are current, accurate, and complete.",
+      "section_ref": "E.2",
+      "page": 62,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(d) The offeror shall post the information in paragraphs (c)(1)(i) through (c)(1)(iv) of this\nprovision in FAPIIS as required through maintaining an active registration in the System for\nAward Management, which can be accessed via https://www.sam.gov (see 52.204-7).",
+      "normalized": "Offeror shall post the required information in paragraphs (c)(1)(i)-(iv) in FAPIIS by maintaining active SAM registration.",
+      "section_ref": "E.2",
+      "page": 62,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The offeror represents as part of its offer that—\n(i) It [ ] is, [ ] is not a small business concern; or\n(ii) It [ ] is, [ ] is not a small business joint venture that complies with the requirements of 13\nCFR 121.103(h) and 13 CFR 125.8(a) and (b). [The offeror shall enter the name and unique\nentity identifier of each party to the joint venture: _________________.]",
+      "normalized": "Offeror must represent in its offer whether it is a small business concern and whether it is a small business joint venture complying with 13 CFR 121.103(h)/125.8(a)-(b), entering JV party names/UEIs if applicable.",
+      "section_ref": "52.219-1(c)(1)",
+      "page": 64,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "[Complete only if the offeror represented itself as a small business concern in paragraph\n(c)(1) of this provision.] The offeror represents that it [ ] is, [ ] is not, a women-owned small\ndisadvantaged business concern.",
+      "normalized": "If offeror represented itself as a small business concern, it must also represent whether it is a women-owned small disadvantaged business concern.",
+      "section_ref": "52.219-1(c)(2)",
+      "page": 64,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Women-owned small business (WOSB) joint venture eligible under the WOSB Program.\nThe offeror represents as part of its offer that it [ ] is, [ ] is not a joint venture that complies with\nthe requirements of 13 CFR 127.506(a) through (c). [The offeror shall enter the name and\nunique entity identifier of each party to the joint venture: _________________.]",
+      "normalized": "Offeror must represent whether it is a WOSB joint venture complying with 13 CFR 127.506(a)-(c) and enter JV party names/UEIs.",
+      "section_ref": "52.219-1(c)(3)",
+      "page": 64,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Economically disadvantaged women-owned small business (EDWOSB) joint venture. The\nofferor represents as part of its offer that it [ ] is, [ ] is not a joint venture that complies with the requirements of 13 CFR 127.506(a) through (c).",
+      "normalized": "Offeror must represent whether it is an EDWOSB joint venture complying with 13 CFR 127.506(a)-(c).",
+      "section_ref": "52.219-1(c)(4)",
+      "page": 64,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "SDVOSB joint venture eligible under the SDVOSB Program. [Complete only if the offeror\nis certified as a SDVOSB concern.] The offeror represents as part of its offer that it [ ] is, [ ] is\nnot a SDVOSB joint venture eligible under the SDVOSB Program that complies with the\nrequirements of 13 CFR 128.402. [The offeror shall enter the name and unique entity identifier\nof each party to the joint venture: _________________.]",
+      "normalized": "If offeror is certified as SDVOSB, it must represent whether it is an SDVOSB joint venture complying with 13 CFR 128.402 and enter JV party names/UEIs.",
+      "section_ref": "52.219-1(c)(5)",
+      "page": 65,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "HUBZone joint venture eligible under the HUBZone Program. [Complete only if the offeror\nis a HUBZone small business concern.] The offeror represents, as part of its offer, that it [ ] is, [\n] is not a HUBZone joint venture that complies with the requirements of 13 CFR 126.616(a)\nthrough (c). [The offeror shall enter the name and unique entity identifier of each party to the\njoint venture: _________________.]",
+      "normalized": "If offeror is a HUBZone small business concern, it must represent whether it is a HUBZone joint venture complying with 13 CFR 126.616(a)-(c) and enter JV party names/UEIs.",
+      "section_ref": "52.219-1(c)(6)",
+      "page": 65,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Each HUBZone small business concern participating in the\nHUBZone joint venture must be certified as a HUBZone concern.",
+      "normalized": "Each HUBZone small business concern participating in a HUBZone joint venture must be certified as a HUBZone concern.",
+      "section_ref": "52.219-1(c)(6)",
+      "page": 65,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "For purposes of withholding under 26 U.S.C. 5000C, the Offeror represents that\n(1) It □ is □ is not a foreign person; and\n(2) If the Offeror indicates \"is\" in paragraph (d)(1) of this provision, then the Offeror represents that—I am claiming\non the IRS Form W-14 □ a full exemption, or □ partial or no exemption [Offeror shall select one] from the excise\ntax.",
+      "normalized": "Offeror must represent whether it is a foreign person and, if so, must indicate on IRS Form W-14 whether it claims full or partial/no exemption from the excise tax.",
+      "section_ref": "52.229-11(d)",
+      "page": 66,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(2) The Offeror shall submit with its offer the IRS Form W-14. If the IRS Form W-14 is not submitted with the offer,\nexemptions will not be applied to any resulting contract and the Government will withhold a full 2 percent of each\npayment.",
+      "normalized": "Offeror shall submit IRS Form W-14 with its offer, or exemptions will not be applied and full 2% withholding will occur.",
+      "section_ref": "52.229-11(e)(2)",
+      "page": 67,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "If the Offeror selects \"is\" in paragraph (d)(1) and \"partial or no exemption\" in paragraph (d)(2) of this provision,\nthe Offeror will be subject to withholding in accordance with the clause at FAR 52.229-12, Tax on Certain Foreign\nProcurements, in any resulting contract.",
+      "normalized": "If offeror selects 'is' a foreign person and 'partial or no exemption,' offeror will be subject to withholding under FAR 52.229-12.",
+      "section_ref": "52.229-11(f)",
+      "page": 67,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(a) Protests, (as defined in FAR 33.102), that are filed directly with an agency, and copies of any\nprotests that are filed with the Government Accountability Office (GAO), must be served on the\nContracting Officer identified in the solicitation by obtaining written and dated acknowledgment\nof receipt from them.",
+      "normalized": "Offeror filing a protest must serve it on the Contracting Officer and obtain written, dated acknowledgment of receipt.",
+      "section_ref": "52.233-2(a)",
+      "page": 67,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(b) The copy of any protest must be received in the office designated above within one day of\nfiling a protest with the GAO.",
+      "normalized": "Offeror must ensure the copy of any protest is received in the designated office within one day of filing with GAO.",
+      "section_ref": "52.233-2(b)",
+      "page": 67,
+      "verb": "must",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(1) Covered telecommunications and video surveillance. The Offeror shall review the list of\nexcluded parties in the System for Award Management (SAM) at https://www.sam.gov for\nentities excluded from receiving federal awards for “covered telecommunications equipment or\nservices.”",
+      "normalized": "Offeror shall review the SAM excluded parties list for covered telecommunications equipment/services entities.",
+      "section_ref": "52.240-90(b)(1)",
+      "page": 68,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(i) The Offeror shall search in SAM for the phrase “FASCSA order” for any covered article,\nor any products or services produced or provided by a source, if there is an applicable FASCSA\norder described in paragraph (e) of FAR 52.240-91, Security Prohibitions and Exclusions.",
+      "normalized": "Offeror shall search SAM for 'FASCSA order' entries applicable to covered articles/sources, if an applicable order exists.",
+      "section_ref": "52.240-90(b)(2)(i)",
+      "page": 68,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(ii) The Offeror shall review the solicitation for any FASCSA orders that are not in SAM but\nare effective and apply to the solicitation and resultant contract (see FAR 40.204-1(c)(2)).",
+      "normalized": "Offeror shall review the solicitation for FASCSA orders not in SAM but effective and applicable.",
+      "section_ref": "52.240-90(b)(2)(ii)",
+      "page": 68,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(c) Covered telecommunications equipment or services representations. By submission of its\noffer, the Offeror represents that, after conducting a reasonable inquiry (that looks at any\ninformation in the Offeror’s possession but does not need to include an internal or third-party\naudit)—\n(1) It will not provide covered telecommunications equipment or services to the Government\nin the performance of any contract, subcontract or other contractual instrument resulting from\nthis solicitation, except as waived by the solicitation, or as disclosed in paragraph (g); and\n(2) It does not use covered telecommunications equipment or services, or use any\nequipment, system, or service that uses covered telecommunications equipment or services,\nexcept as waived by the solicitation, or as disclosed in paragraph (g).",
+      "normalized": "Offeror represents, after reasonable inquiry, that it will not provide and does not use covered telecommunications equipment or services, except as waived or disclosed.",
+      "section_ref": "52.240-90(c)",
+      "page": 69,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(d) FASCSA Representation. By submission of this offer, the offeror represents that it has\nconducted a reasonable inquiry, and that the offeror does not propose to provide or use in\nresponse to this solicitation any covered article, or any products or services produced or\nprovided by a source, if the covered article or the source is prohibited by an applicable FASCSA\norder in effect on the date the solicitation was issued, except as waived by the solicitation, or as\ndisclosed in paragraph (g).",
+      "normalized": "Offeror represents, after reasonable inquiry, that it does not propose to provide or use any covered article/source prohibited by an applicable FASCSA order, except as waived or disclosed.",
+      "section_ref": "52.240-90(d)",
+      "page": 69,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(e) Sudan certification. By submission of its offer, the offeror certifies, after conducting a\nreasonable inquiry (that looks at any information in the offeror’s possession but does not need\nto include an internal or third-party audit), that the offeror does not conduct any restricted\nbusiness operations in Sudan.",
+      "normalized": "Offeror certifies, after reasonable inquiry, that it does not conduct restricted business operations in Sudan.",
+      "section_ref": "52.240-90(e)",
+      "page": 69,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(f) Iran Representation and Certifications.\n(1) Except as provided in paragraph (f)(2) of this provision or if a waiver has been granted in\naccordance with FAR 40.203-3, the offeror, after conducting a reasonable inquiry (that looks at\nany information in the offeror’s possession but does not need to include an internal or third-party\naudit), by submission of its offer—\n(i) Represents, to the best of its knowledge and belief, that the offeror does not export any\nsensitive technology to the government of Iran or any entities or individuals owned or controlled\nby, or acting on behalf or at the direction of, the government of Iran;\n(ii) Certifies that the offeror, or any person (as defined at section 15 of the Iran Sanctions Act\nof 1996, Pub. L. 104-172, 50 U.S.C. 1701 note) owned or controlled by the offeror, does not\nengage in any activities for which sanctions may be imposed under section 5 of the Act. These\nsanctioned activities are in the areas of development of the petroleum resources of Iran,\nproduction of refined petroleum products in Iran, sale and provision of refined petroleum\nproducts to Iran, and contributing to Iran’s ability to acquire or develop certain weapons or\ntechnologies; and\n(iii) Certifies that the offeror, and any person owned or controlled by the offeror, does not\nknowingly engage in any transaction that exceeds $15,000 with Iran’s Revolutionary Guard",
+      "normalized": "Offeror represents/certifies, after reasonable inquiry, regarding non-export of sensitive technology to Iran, non-engagement in Iran-sanctioned petroleum/weapons activities, and non-engagement in transactions exceeding $15,000 with Iran's Revolutionary Guard; text continues past excerpt end.",
+      "section_ref": "52.240-90(f)(1)",
+      "page": 69,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(iii) The offeror shall email questions concerning sensitive technology to the Department of State at CISADA106@state.gov.",
+      "normalized": "Offeror shall email questions concerning sensitive technology to the Department of State at the listed address.",
+      "section_ref": "Section E",
+      "page": 70,
+      "verb": "shall",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(g) Disclosure.\n(1) If the Offeror is not able to represent compliance with the prohibitions in paragraphs (c) or\n(d), then the Offeror shall disclose within 72 hours to the contracting office identified in\nparagraph (g)(2) the following information for each product or service not compliant:\n(i) Contract number and order number, if applicable;\n(ii) Identification of whether this disclosure relates to paragraph (c) on covered\ntelecommunication equipment or services, or to paragraph (d) on FASCSA orders;\n(iii) A description of the products or services that the Contractor identifies or has reason to\nsuspect is prohibited (include brand; model number, such as the original equipment\nmanufacturer (OEM) number, manufacturer part number, or wholesaler number; and item\ndescription, as applicable);\n(iv) The entity that produced the product or service (include entity name, unique entity\nidentifier, Contractor and Government Entity (CAGE) code, facilities responsible for design,\nfabrication, assembly, packaging, and test of the product, and whether the entity was the OEM\nor a distributor (provide manufacturer codes and distributor codes used for the product));\n(v) Description of the functionality of the product or service and how that functionality\nimpacts the risk to the product or service;\n(vi) An explanation of any factors relevant to determining if the product or service should be\npermitted by an applicable exception, exemption, or waiver (if the offeror would like the\nGovernment to consider a waiver);\n(vii) Whether alternative products or services are available that would be compliant with the\nprohibition;\n(viii) If the product or service is related to item maintenance, include the following\ninformation on the item being maintained:",
+      "normalized": "If offeror cannot represent compliance with prohibitions in (c)/(d), offeror shall disclose within 72 hours the listed information for each noncompliant product/service (items i-viii listed; continues on next page with items A-C and ix).",
+      "section_ref": "Section E",
+      "page": 70,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(A) Brand;\n(B) Model number, OEM number, manufacturer part number, or wholesaler number; and\n(C) Item description, as applicable.\n(ix) Any readily available information about mitigation actions undertaken or recommended.",
+      "normalized": "Continuation of disclosure content list from prior page: items A-C (item maintenance details) and item ix (mitigation actions).",
+      "section_ref": "Section E",
+      "page": 71,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "(2) If a disclosure is required to be submitted to a contracting office, the offeror shall submit\nthe disclosure as follows:\n(i) If a Department of Defense contracting office, the offeror shall submit the disclosure to\nthe website at https://dibnet.dod.mil.\n(ii) For all other contracting offices, the Offeror shall submit the disclosure to the Contracting\nOfficer.",
+      "normalized": "If a disclosure must be submitted, offeror shall submit it to DoD website (if DoD contracting office) or to the Contracting Officer (all other offices).",
+      "section_ref": "Section E",
+      "page": 71,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "(3) If the disclosure provided does not contain any of the information required by paragraph\n(1), and the Offeror later discovers new information that is required by paragraph (1), then the\nOfferor shall submit a subsequent disclosure within 72 hours of discovering the new information.",
+      "normalized": "If offeror later discovers information required by paragraph (1) missing from its disclosure, offeror shall submit a subsequent disclosure within 72 hours of discovery.",
+      "section_ref": "Section E",
+      "page": 71,
+      "verb": "conditional",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The offeror is cautioned that the listed provisions may include blocks that\nmust be completed by the offeror and submitted with its quotation or offer.",
+      "normalized": "Offeror must complete any blocks in the listed incorporated-by-reference provisions and submit them with its quotation or offer.",
+      "section_ref": "E.8 52.252-1",
+      "page": 71,
+      "verb": "imperative",
+      "category": "instruction",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "FAR Title Date\nNumber\n52.203-11 CERTIFICATION AND DISCLOSURE REGARDING SEP 2024\nPAYMENTS TO INFLUENCE CERTAIN FEDERAL\nTRANSACTIONS\n52.203-18 PROHIBITION ON CONTRACTING WITH ENTITIES THAT JAN 2017\nREQUIRE CERTAIN INTERNAL CONFIDENTIALITY\nAGREEMENTS OR STATEMENTS—REPRESENTATION\n52.204-7 SYSTEM FOR AWARD MANAGEMENT—REGISTRATION NOV 2025\n(DEVIATION)\n852.215-72 NOTICE OF INTENT TO RE-SOLICIT OCT 2019\n852.233-70 PROTEST CONTENT/ALTERNATIVE DISPUTE OCT 2018\nRESOLUTION\n852.233-71 ALTERNATE PROTEST PROCEDURE OCT 2018\n852.239-75 INFORMATION AND COMMUNICATION TECHNOLOGY FEB 2023\nACCESSIBILITY NOTICE",
+      "normalized": "Clause list incorporated by reference in Addendum to 52.212-1 (7 clauses: 52.203-11, 52.203-18, 52.204-7, 852.215-72, 852.233-70, 852.233-71, 852.239-75), Section E, page 72.",
+      "section_ref": "Section E",
+      "page": 72,
+      "verb": "declaration",
+      "category": "admin",
+      "confidence": "high"
+    },
+    {
+      "verbatim": "The following factors shall be used to evaluate offers:\nFactor 1: Technical\n- Offeror is technically capable of providing all required line items and provides authorized\ndistributor’s letter for branded flooring materials.\nFactor 2: Delivery / Period of Performance\n- Provide an overview of the delivery timeline. Indicate if there are any supply chain\nand/or long lead timelines. The Government will review the lead time for delivery and\ncompletion. A shorter delivery time will be considered more favorable.\nFactor 3: Socioeconomic Considerations\n- Socioeconomic Considerations: In an effort to achieve socioeconomic small business\ngoals, the Government will evaluate proposed participation in performance of the\ncontract by Service-Disabled Veteran-Owned Small Businesses (“SDVOSB”) and",
+      "normalized": "Evaluation factors list (Factor 1 Technical, Factor 2 Delivery/Period of Performance, Factor 3 Socioeconomic Considerations) used to evaluate offers; continues on next page with Factor 3 conclusion and Factor 4 Price.",
+      "section_ref": "852.239-75(a)",
+      "page": 72,
+      "verb": "declaration",
+      "category": "evaluation",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "Veteran-Owned Small Businesses (“VOSB”). The following clauses, which are included\nin the Addendum to FAR 52.212-4 in Section C in of this Solicitation, set forth what will\nbe considered under this evaluation factor.\n- VAAR 852.215-70, SDVOSB and VOSB Evaluation Factors (DEC 2009)\n- VAAR 852.215-71, Evaluation Factor Commitments (DEC 2009)\n- VAAR 852.219-76, VA Notice of Limitations on Subcontracting – Certificate of\nCompliance for Supplies and Products (JAN 2023) (DEVIATION)\nFactor 4: Price\n- Complete all contract line-item numbers (CLIN) listed in section B2 Price/Cost Schedule.\nThe quote should contain the quoter’s best terms from a price standpoint. The\nGovernment will evaluate quotes for award purposes by adding the total price for all\ncontract line-items. Price quote must be submitted separately from the other factor\nsubmissions.",
+      "normalized": "Continuation of evaluation factors list from prior page: Factor 3 (SDVOSB/VOSB clauses) and Factor 4 Price.",
+      "section_ref": "852.239-75(a)",
+      "page": 73,
+      "verb": "declaration",
+      "category": "evaluation",
+      "confidence": "review"
+    },
+    {
+      "verbatim": "A written notice of award or acceptance of an offer, mailed or otherwise furnished to the successful offeror within the time for acceptance specified in the offer, shall result in a binding contract without further action by either party.",
+      "normalized": "Found by the coverage check and not by the reader: A written notice of award or acceptance of an offer, mailed or otherwise furnished to the successful offeror within the time for acceptance specified in the offer, shall result in a binding contract without further ac...",
+      "section_ref": "52.212-2 (c)",
+      "page": 73,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    },
+    {
+      "verbatim": "[The offeror shall enter the name and unique entity identifier of each party to the joint venture:",
+      "normalized": "Found by the coverage check and not by the reader: [The offeror shall enter the name and unique entity identifier of each party to the joint venture:",
+      "section_ref": "52.219-1(c)(4)",
+      "page": 65,
+      "verb": "shall",
+      "category": "performance",
+      "confidence": "review",
+      "origin": "coverage-backstop"
+    }
+  ],
+  "patchedRowsAdded": 0,
+  "truncationsRecovered": 0,
+  "emptyChunksRecovered": 0,
+  "truncationsOutstanding": 0,
+  "costExcludesPatch": true
+}
