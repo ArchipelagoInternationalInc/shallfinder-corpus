@@ -556,10 +556,10 @@
   },
   "reviewFlagged": 781,
   "coverage": {
-    "verb_occurrences": 1120,
+    "verb_occurrences": 1119,
     "captured": 893,
     "excluded": {
-      "definitional": 29,
+      "definitional": 30,
       "government_actor": 23,
       "schedule": 155
     },
@@ -627,7 +627,7 @@
       324,
       403
     ],
-    "unresolved": 14,
+    "unresolved": 13,
     "not_processed": [
       {
         "pages": [
@@ -885,14 +885,6 @@
         ],
         "count": 1,
         "sentence": "ALL EMPLOYEES PERFORMING WORK COVERED HEREIN SHALL ALL WORK PERFORMED ON UNDERGROUND STRUCTURES NOT SPECIFICALLY COVERED HEREIN."
-      },
-      {
-        "page": 132,
-        "verbs": [
-          "shall"
-        ],
-        "count": 1,
-        "sentence": "THIS PARAGRAPH SHALL"
       },
       {
         "page": 133,
@@ -19384,8 +19376,8 @@
     "addedRowsDropped": 2,
     "after": {
       "rows": 1951,
-      "unresolved": 14,
-      "items": 14
+      "unresolved": 13,
+      "items": 13
     }
   }
 }
